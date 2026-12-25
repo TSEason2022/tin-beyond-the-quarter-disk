@@ -1,0 +1,21 @@
+{
+  "build": "git archive of the local verification commit, with a warm Lake cache",
+  "github_note": "The browser upload has its own commit history. Compare the source lock, Lean subtree and file digests.",
+  "lean_tree": "13fdff27fcb4da35be74b1feea7aab4c2dc70405",
+  "local_baseline_equivalence": [
+    "audit.log",
+    "trace.log",
+    "declarations.json",
+    "dependencies.json",
+    "target-audit.json",
+    "targets.log",
+    "kernel-modules.json",
+    "kernel.log",
+    "finite.json"
+  ],
+  "locked_files": 280,
+  "reference": "V10, three original files checked separately before packaging. The repository includes only their fingerprints.",
+  "source_commit_local": "ea26f167e1d2dd21dec82e5d17080400e80f5b05",
+  "source_lock_sha256": "2e7b23712ae6f455f9d8b98ac981323a3e504068e18f900d69cddfc5667b4886",
+  "verified_with": "Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)"
+}
