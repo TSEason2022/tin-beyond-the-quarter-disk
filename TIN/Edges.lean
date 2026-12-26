@@ -6,7 +6,7 @@ import Mathlib.Tactic.Ring
 /-!
 # Matrix-path edge algebra
 
-This file proves the least correction in (58) of the V10 manuscript, the
+This file proves the least correction in (58) of the manuscript, the
 pointwise trace inequality in the proof of (59), and the geometry of the
 diagonal bounds in (57). Symmetric real matrices are represented by the
 three entries in their upper triangles. All quadratic-form tests quantify

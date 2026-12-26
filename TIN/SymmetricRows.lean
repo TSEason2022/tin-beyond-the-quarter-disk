@@ -1,4 +1,4 @@
-import TIN.V10
+import TIN.Theorems
 
 /-!
 # Symmetric specialization of the weighted comparisons
@@ -30,7 +30,7 @@ theorem characterization (hP : 0 < P) (hg₁ : g₁ ^ 2 = g ^ 2) (hg₂ : g₂ ^
       exact ((W_iff_test (c := c) hg₁ hg₂ hP hP hq hq).trans
         (Symmetric.test_iff_logarithmic hP hg)).mp
   have sufficient : logarithmic P g → Weighted.W c (Full c g₁ g₂) :=
-    fun h => (V10.coding (c := c) hg₁ hg₂ hP hP).weighted
+    fun h => (Theorems.coding (c := c) hg₁ hg₂ hP hP).weighted
       (Symmetric.uniform_of_logarithmic hP h)
   exact ⟨⟨necessary ∘ restrict, sufficient⟩, ⟨necessary, restrict ∘ sufficient⟩⟩
 

@@ -1,4 +1,4 @@
-import TIN.V10
+import TIN.Theorems
 
 /-!
 # Consequences of the two projections
@@ -24,14 +24,14 @@ theorem classification (a b : Bool) (hu : 0 ≤ u) (hv : 0 ≤ v) :
     (Every (ByRows (family a b)) u v ↔ Disk u v) ∧
     (SomeChannel (ByRows (family a b)) u v ↔ Possible u v) := by
   by_cases h : u = 0 ∨ v = 0
-  · obtain ⟨ha,hs,wa,ws⟩ := V10.axis a b hu hv h
+  · obtain ⟨ha,hs,wa,ws⟩ := Theorems.axis a b hu hv h
     obtain ⟨he,hd⟩ := Regions.axes hu hv h
     have hp := hd.symm.trans he.symm
     exact ⟨ha.trans hd.symm,hs.trans hp,wa.trans hd.symm,ws.trans hp⟩
   · push Not at h
     have hu' := hu.lt_of_ne h.1.symm
     have hv' := hv.lt_of_ne h.2.symm
-    obtain ⟨ha,hs,wa,ws⟩ := V10.theorem_one a b hu' hv'
+    obtain ⟨ha,hs,wa,ws⟩ := Theorems.theorem_one a b hu' hv'
     have he := (possible_pos hu' hv').symm
     exact ⟨ha,hs.trans he,wa,ws.trans he⟩
 

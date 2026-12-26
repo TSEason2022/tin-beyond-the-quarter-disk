@@ -3,7 +3,7 @@ import TIN.Users
 import Six.HighTheorem
 
 /-!
-# Identification of the first Gaussian transition in V10
+# Identification of the first Gaussian transition in the paper
 
 The only import of the all-power theorem is in this module. The theorem
 is applied at the squared gain q. The coordinates p and s are those of
@@ -22,7 +22,7 @@ open TIN.FirstTransition TIN.Symmetric TIN.Operational
 open Threshold (P_G)
 open Asymptotic (P_W)
 
-/-- Gains are ordered by transmitter in V10 and by receiver in Letters.
+/-- Gains are ordered by transmitter in the paper and by receiver in Letters.
 We need the open first interval only, with no endpoint convention. -/
 theorem upper {q : ℝ} (hq : 0 < q) (a b : Bool) (D : Six.Plan q)
     (h : Six.PaperFormulas D (gain b q) (gain a q)) :

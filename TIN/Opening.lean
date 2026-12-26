@@ -1,4 +1,4 @@
-import TIN.V10
+import TIN.Theorems
 import TIN.TableOld
 import TIN.Examples
 
@@ -98,7 +98,7 @@ theorem zero_gain (a b : Bool) :
     ¬ BddAbove (optimalPowers (sumCapacity a b) 0) := by
   have he : optimalPowers (sumCapacity a b) 0 = Ioi 0 := by
     ext P
-    exact ⟨fun h => h.1, fun h => ⟨h, (V10.theorem_two a b).1 0 P le_rfl h
+    exact ⟨fun h => h.1, fun h => ⟨h, (Theorems.theorem_two a b).1 0 P le_rfl h
       (by simp [Logarithmic.logarithmic, Logarithmic.B])⟩⟩
   exact ⟨he, by rw [he]; exact not_bddAbove_Ioi (0:ℝ)⟩
 
@@ -134,7 +134,7 @@ theorem channel_II (a b : Bool) :
     Examples.tin 100 (1/5) = Real.log 21 ∧
     capacity (sumCapacity a b) (1/5) 100 = Real.log 21 := by
   refine ⟨Examples.same_reduced_pair.2.2.2, Examples.channel_II_rates.1, ?_⟩
-  have h := (V10.theorem_two a b).1 (1/5) 100 (by norm_num) (by norm_num)
+  have h := (Theorems.theorem_two a b).1 (1/5) 100 (by norm_num) (by norm_num)
     Examples.channel_II_improvement.2
   norm_num [Logarithmic.B] at h
   exact h

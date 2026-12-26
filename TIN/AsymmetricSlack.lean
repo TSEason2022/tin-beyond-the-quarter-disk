@@ -3,7 +3,7 @@ import TIN.TableLog
 import Mathlib.Algebra.Order.Round
 
 /-!
-# The asymmetric slack example in V10, lines 673–681
+# The asymmetric slack example in the paper, lines 673–681
 
 For powers 3 and 1 and cross-gain magnitudes 1/2, keep the first normalized
 weight equal to 1 and vary the second weight. All logarithm bounds use

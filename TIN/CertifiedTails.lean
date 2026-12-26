@@ -3,7 +3,7 @@ import TIN.RampTables
 import TIN.Boxes
 
 /-!
-# The two concrete V10 mixtures on their entire asymmetric boxes
+# The two concrete mixtures on their entire asymmetric boxes
 
 All ordinates and abscissas in the lower certificates are discharged by the
 kernel, with no numerical assumptions. Only the final capacity applications

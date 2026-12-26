@@ -3,7 +3,7 @@ import TIN.RampSweep
 import TIN.KnotData
 
 /-!
-# End-to-end lower checks on the V10 path lists
+# End-to-end lower checks on the path lists
 
 For each library both columns are certified directly at all the rows. The
 right limit is included as the first row of each increasing list.

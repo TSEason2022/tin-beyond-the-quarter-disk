@@ -2,7 +2,7 @@ import TIN.KnotData
 import TIN.RealKnots
 
 /-!
-# Conditional transfer of the two V10 certificates
+# Conditional transfer of the two certificates
 
 The integer inequalities, their zero limits and the conversion of the margins
 to 38/10⁶ and 26/10⁶ are checked in Lean. Each application still needs
