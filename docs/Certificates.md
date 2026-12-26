@@ -1,10 +1,10 @@
-# Replaying the V10 finite certificates
+# Replaying the finite certificates
 
-The [certificate directory](../certificates/) contains the V10 manuscript's verification files verbatim. [The replay driver](../scripts/replay.py) runs the ten original Python programs. Its report records a separate arithmetic check. It produces no Lean proof terms and requires no Lean installation.
+The [certificate directory](../certificates/) contains the original verification files for the paper. [The replay driver](../scripts/replay.py) runs the ten original Python programs. Its report records a separate arithmetic check. It produces no Lean proof terms and requires no Lean installation.
 
 ## Reproduce the audit
 
-Run from the repository root with Python 3.12 and assertions enabled. The standard library suffices. No downloads, random seed, solver or floating-point tolerance are required.
+Run these commands from the directory containing `check.sh`. Use Python 3.12 with assertions enabled. The standard library suffices. No downloads, random seed, solver or floating-point tolerance are required.
 
 ```sh
 python3 -B scripts/replay.py > replay.json

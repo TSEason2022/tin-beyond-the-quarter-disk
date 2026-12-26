@@ -1,6 +1,6 @@
 # When does treating interference as noise achieve sum capacity?
 
-Shuo Tan and Syed A. Jafar study this question in *Treating Interference as Noise Beyond the Quarter Disk in the Two-User Gaussian Interference Channel*. The four theorems below follow the numbering of version 10. [V10.lean](../TIN/V10.lean) collects their Lean statements. The [paper guide](Paper.md) and [proof map](Coverage.md) locate the supporting results.
+Shuo Tan and Syed A. Jafar study this question in *Treating Interference as Noise Beyond the Quarter Disk in the Two-User Gaussian Interference Channel*. [Theorems.lean](../TIN/Theorems.lean) collects the formal statements of Theorems 1–4 in the order they appear in the paper. The [paper guide](Paper.md) and [proof map](Coverage.md) locate the supporting results.
 
 For $j=3-i$, receiver $i$ observes $Y_i=X_i+h_{ij}X_j+Z_i$, where the noises are independent standard Gaussians, independent of the inputs. Write
 

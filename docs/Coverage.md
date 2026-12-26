@@ -1,8 +1,8 @@
-# V10 | Statements and proof dependencies
+# Statements and proof dependencies
 
-The [reference fingerprints](../reference/SHA256SUMS) identify the original V10 PDF, single-file LaTeX source and Overleaf archive used for the [manuscript mapping](Paper.md). To verify these three files, run `shasum -a 256 -c /path/to/reference/SHA256SUMS` from the directory containing them.
+The [reference fingerprints](../reference/SHA256SUMS) identify the original PDF, single-file LaTeX source and Overleaf archive used for the [manuscript mapping](Paper.md). To verify the three originals, use the filenames listed in the manifest and run `shasum -a 256 -c /path/to/reference/SHA256SUMS` from the directory containing them.
 
-The [public paper on Zenodo](https://doi.org/10.5281/zenodo.25643817) differs from the original PDF only on page 26, which adds a Lean acknowledgment. To verify the public PDF, run `shasum -a 256 TIN-Beyond-the-Quarter-Disk-v10-main-results.pdf` and compare the result with `20c900f0e5ea851be7bf94f9a14a8c38624df7f140f7d13b03a10a7fd9ac7a34`.
+The [public paper on Zenodo](https://doi.org/10.5281/zenodo.25643817) differs from the original PDF only on page 26, which adds a Lean acknowledgment. To check the PDF downloaded from Zenodo, run `shasum -a 256 /path/to/downloaded.pdf` and compare the result with `20c900f0e5ea851be7bf94f9a14a8c38624df7f140f7d13b03a10a7fd9ac7a34`.
 
 All names below omit the prefix `TIN.` unless they belong to the cited project. The [searchable index](../evidence/Index.html) shows the elaborated types, defining files, lines and transitive axioms. [Inspect.lean](../evidence/Inspect.lean) contains reproducible statement and axiom probes.
 
@@ -16,14 +16,14 @@ The random construction includes a joint choice of codebooks satisfying both bud
 
 ## Numbered results
 
-| V10 result | Public entries | Exact scope |
+| Result | Public entries | Exact scope |
 |---|---|---|
-| Theorem 1 and Fig. 1 | `V10.theorem_one`, `V10.axis` | Universal and existential projections of optimality and the weighted method. The quarter-circle arc and unit axis intercepts are included. Both tests in the positive-coordinate existential disjunction are strict. |
-| Theorem 2 | `V10.theorem_two`, `V10.asymptotically_sharp`, `V10.symmetric_bounds` | Logarithmic sufficient condition, greatest positive certified power and both leading limits. The sign pair stays fixed. No small-gain result from [10] enters these proofs. |
-| Theorem 3 | `V10.theorem_three`, `SingleRow.receiver_one`, `SingleRow.receiver_two`, `DimensionWeights.theorem_three`, `SymmetricRows.characterization` | Independent centered full-power inputs and diagonal Gaussian inputs give the same test. The pair is ordered as in the paper. The equivalence concerns existence of comparison coefficients. Its capacity implication is one-way. |
-| Theorem 4 | `V10.theorem_four`, `V10.theorem_four_lp`, `KernelCapacity.capacity_eq_lp`, `KernelEndpoint.no_improvement` | A finite menu of valid inequalities and weights passing both tail tests suffice. `KernelCapacity.Rows` binds the comparisons to the two physical entropy deficits. The LP uses one weight vector per receiver, shared by both columns. |
+| Theorem 1 and Fig. 1 | `Theorems.theorem_one`, `Theorems.axis` | Universal and existential projections of optimality and the weighted method. The quarter-circle arc and unit axis intercepts are included. Both tests in the positive-coordinate existential disjunction are strict. |
+| Theorem 2 | `Theorems.theorem_two`, `Theorems.asymptotically_sharp`, `Theorems.symmetric_bounds` | Logarithmic sufficient condition, greatest positive certified power and both leading limits. The sign pair stays fixed. No small-gain result from [10] enters these proofs. |
+| Theorem 3 | `Theorems.theorem_three`, `SingleRow.receiver_one`, `SingleRow.receiver_two`, `DimensionWeights.theorem_three`, `SymmetricRows.characterization` | Independent centered full-power inputs and diagonal Gaussian inputs give the same test. The pair is ordered as in the paper. The equivalence concerns existence of comparison coefficients. Its capacity implication is one-way. |
+| Theorem 4 | `Theorems.theorem_four`, `Theorems.theorem_four_lp`, `KernelCapacity.capacity_eq_lp`, `KernelEndpoint.no_improvement` | A finite menu of valid inequalities and weights passing both tail tests suffice. `KernelCapacity.Rows` binds the comparisons to the two physical entropy deficits. The LP uses one weight vector per receiver, shared by both columns. |
 | Lemma 1 | `LemmaOne.comparison`, `LemmaOne.fixed_dimension`, `LemmaOne.characterization` | General square-integrable martingale pairs, including infinite conditional KL cost. The equivalence holds separately at each positive dimension. |
-| Proposition 1 | `GaussianBenchmark.benchmark_iff`, `GaussianBenchmark.threshold`, `V10.symmetric_bounds` | Actual KL mutual information for arbitrary independent Gaussian blocks, including singular inputs, subject to upper power constraints. |
+| Proposition 1 | `GaussianBenchmark.benchmark_iff`, `GaussianBenchmark.threshold`, `Theorems.symmetric_bounds` | Actual KL mutual information for arbitrary independent Gaussian blocks, including singular inputs, subject to upper power constraints. |
 | Proposition 2 | `PhysicalTwo.proposition_two`, `PhysicalTwo.lower_endpoint` | Operational sufficiency at the two observation levels, including the single-inversion formulation. |
 | Proposition 3 | `TransitionAxes.proposition_three`, `TransitionAxes.contact`, `ProbeBounds.lower_probe`, `SharpBracket.bracket` | Three intervals, uniqueness and location of the transition, two strict crossover equivalences, strict Gaussian gap and the limit 1/2. |
 | Proposition 4 | `GeneralPath.proposition4`, `DeficitIdentity.proposition4`, `OneEdge.chord` | Arbitrary admissible finite paths, including constant levels. The second entry uses the standardized entropy deficit directly. |
@@ -40,7 +40,7 @@ The random construction includes a joint choice of codebooks satisfying both bud
 
 ## Where the cited theorem enters
 
-R. Wydaeghe, [Sum capacity at every power for symmetric Gaussian interference channels with sufficiently weak interference](https://github.com/rwydaegh/sum-capacity/tree/99a22b02118beac3b9d047be315c71d2b9b12c79), version pinned in [lake-manifest.json](../lake-manifest.json). The source module is [Six.HighTheorem](https://github.com/rwydaegh/sum-capacity/blob/99a22b02118beac3b9d047be315c71d2b9b12c79/formal/six/lean/Six/HighTheorem.lean). The source uses g for the squared cross coefficient q of V10, and its schedule uses q²P. The first two physical contacts are p/q and s/(2q²).
+R. Wydaeghe, [Sum capacity at every power for symmetric Gaussian interference channels with sufficiently weak interference](https://github.com/rwydaegh/sum-capacity/tree/99a22b02118beac3b9d047be315c71d2b9b12c79), version pinned in [lake-manifest.json](../lake-manifest.json). The source module is [Six.HighTheorem](https://github.com/rwydaegh/sum-capacity/blob/99a22b02118beac3b9d047be315c71d2b9b12c79/formal/six/lean/Six/HighTheorem.lean). Wydaeghe denotes the squared cross gain $q$ by $g$ and uses $q^2P$ in his schedule. The first two physical contacts are $p/q$ and $s/(2q^2)$.
 
 `FirstTransition.CitedFirstBranch` states the required intermediate fact. `Wydaeghe.cited_first_branch` proves it by applying `Six.sum_capacity_at_every_power` and `BridgeSupport.commonSupport`. `Users.mem_sum` reverses the gain indices to use the receiver convention of `Letters.Operational.region`. `RatePair.split` supplies two simultaneous rate targets, and `Expurgate.limit_upper` via `Expurgate.subset_peak_nonneg` handles positive per-codeword power slack. The endpoint argument then yields `Wydaeghe.eventual`, `Wydaeghe.first_branch`, `Wydaeghe.threshold_expansion`, `Wydaeghe.gap_expansion` and `Wydaeghe.gap_limit`. The small-gain cutoff is existential.
 

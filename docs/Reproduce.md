@@ -1,8 +1,8 @@
-# Reproduce the V10 checks
+# Reproduce the Lean and certificate checks
 
 Start in a fresh clone with Git, a POSIX shell, Python 3.12 and Lean managed by Elan. The Python scripts use only the standard library. Keep assertions enabled. The first run needs network access to fetch the [pinned toolchain](../lean-toolchain), [dependencies](../lake-manifest.json) and mathlib cache.
 
-From the repository root, run
+From the Lean package directory containing `check.sh` and `lakefile.toml`, run
 
 ```sh
 lake exe cache get
@@ -29,4 +29,4 @@ For Lean checks alone, run `sh ./check.sh --lean-only`. This still uses Python b
 
 The replay checks the combined axiom inventory against `propext`, `Classical.choice` and `Quot.sound`. The Lean toolchain, mathlib and its dependencies remain trusted. See [Coverage](Coverage.md) for the correspondence between formal statements and the paper.
 
-Keep only [SHA256SUMS](../reference/SHA256SUMS) in `reference/`. The verifier checks this inventory of three V10 fingerprints. The manuscript files are absent from the repository, so `paper_files_verified: false` is expected.
+Keep only [SHA256SUMS](../reference/SHA256SUMS) in `reference/`. The verifier checks the three manuscript fingerprints in this manifest. The original manuscript files are stored separately from the Lean package, so `paper_files_verified: false` is expected. See [Coverage](Coverage.md) for the SHA-256 digest of the PDF deposited on Zenodo.
