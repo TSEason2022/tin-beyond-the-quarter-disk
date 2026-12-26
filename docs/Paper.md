@@ -1,6 +1,8 @@
 # A guide to the Lean proofs by manuscript section
 
-Start with the [four main theorem statements](../TIN/V10.lean) and the [results overview](Results.md). The tables follow the 26-page V10 manuscript. Page numbers refer to the PDF and line numbers to the single-file LaTeX source. The [SHA-256 manifest](../reference/SHA256SUMS) identifies the PDF, source and Overleaf archive. This repository omits all three unpublished files.
+Start with the [four main theorem statements](../TIN/V10.lean) and the [results overview](Results.md). The tables use page numbers from the original 26-page V10 PDF and line numbers from its single-file LaTeX source. The [SHA-256 manifest](../reference/SHA256SUMS) identifies those two files and the original Overleaf archive.
+
+The [public paper on Zenodo](https://doi.org/10.5281/zenodo.25643817) adds a Lean acknowledgment on page 26. All other pages are unchanged. The [verification guide](Coverage.md) gives the public PDF’s SHA-256 digest. The authors reserve all rights to the paper.
 
 **Finding a declaration.** The tables omit the common `TIN.` prefix. Search the [theorem index](../evidence/Index.html) by name for the full type and axiom dependencies of a public theorem. Search the [dependency trace](../evidence/trace.log) by fully qualified name for definitions, auxiliary lemmas and direct references.
 

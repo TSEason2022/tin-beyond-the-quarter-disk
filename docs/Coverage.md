@@ -1,6 +1,10 @@
 # V10 | Statements and proof dependencies
 
-The [reference fingerprints](../reference/SHA256SUMS) identify the V10 PDF, the single-file LaTeX source and the Overleaf archive. The authors keep these files separately. Readers with an authorized copy can run `shasum -a 256 -c /path/to/reference/SHA256SUMS` from the directory containing those three files. All names below omit the prefix `TIN.` unless they belong to the cited project. The [searchable index](../evidence/Index.html) shows the elaborated types, defining files, lines and transitive axioms. [Inspect.lean](../evidence/Inspect.lean) contains reproducible statement and axiom probes.
+The [reference fingerprints](../reference/SHA256SUMS) identify the original V10 PDF, single-file LaTeX source and Overleaf archive used for the [manuscript mapping](Paper.md). To verify these three files, run `shasum -a 256 -c /path/to/reference/SHA256SUMS` from the directory containing them.
+
+The [public paper on Zenodo](https://doi.org/10.5281/zenodo.25643817) differs from the original PDF only on page 26, which adds a Lean acknowledgment. To verify the public PDF, run `shasum -a 256 TIN-Beyond-the-Quarter-Disk-v10-main-results.pdf` and compare the result with `20c900f0e5ea851be7bf94f9a14a8c38624df7f140f7d13b03a10a7fd9ac7a34`.
+
+All names below omit the prefix `TIN.` unless they belong to the cited project. The [searchable index](../evidence/Index.html) shows the elaborated types, defining files, lines and transitive axioms. [Inspect.lean](../evidence/Inspect.lean) contains reproducible statement and axiom probes.
 
 ## What equality of rates means
 
