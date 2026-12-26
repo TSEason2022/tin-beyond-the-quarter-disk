@@ -1,7 +1,7 @@
-# Handling this private research copy
+# Reporting a problem
 
-Keep the repository, exports and review notes restricted to authorized recipients. Use a local checkout for the project page and theorem index. No web server, external fonts, telemetry or analytics are required.
+For a security issue or an accidental disclosure, contact the repository owner privately. Include the affected path and revision, the first relevant diagnostic and a minimal description of the impact. Keep credentials, sensitive data and unpublished drafts out of public issues.
 
-If you suspect an accidental disclosure, contact the repository owner privately. Identify the affected path and commit, when you observed it and who may have received it. Avoid posting drafts or credentials in an issue, a public fork or an external service.
+For a mathematical question, identify the Lean declaration, the corresponding statement in the paper and the hypotheses at issue. For a build failure, include the tool versions and the first relevant diagnostic. Redact credentials and machine-specific paths.
 
-For a mathematical concern, include the relevant Lean declaration, the manuscript location, the exact hypotheses at issue and a minimal reproducible example if one is available. For a build problem, include the tool versions and the first relevant diagnostic. Redact credentials and machine-specific paths.
+The project page and theorem index work offline. Rebuilding the proofs requires the dependencies listed in [the reproduction guide](docs/Reproduce.md).

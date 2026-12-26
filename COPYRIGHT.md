@@ -1,22 +1,32 @@
-# Rights and permitted access
+# Copyright and licensing
 
-**Private research copy · V10**  
-*Treating Interference as Noise Beyond the Quarter Disk in the Two-User Gaussian Interference Channel*  
-Shuo Tan and Syed A. Jafar · University of California, Irvine
+**TIN Lean companion · V10**
 
-Copyright © 2026. All rights in protectable original material are reserved by the respective rights holders. The author line identifies the research and preserves the manuscript’s author order. It does not allocate ownership among authors, institutions or other parties.
+Shuo Tan and Syed A. Jafar · [Archived release](https://doi.org/10.5281/zenodo.25643783)
 
-## Use of this copy
+Copyright © 2026 The TIN Lean contributors. Each license below applies only to the material in its stated scope. Where a file contains both code and explanatory content, the terms apply separately to each part.
 
-This repository is intended for access-controlled research and verification. It carries no public software or content license. Keep working copies private. Please obtain written authorization from the appropriate rights holders before redistributing the files, publishing excerpts, sharing a mirror, licensing derivative material or using confidential material outside the agreed review. Direct requests to the manuscript authors through the channel used to arrange access.
+## Software · MIT
 
-Existing agreements, applicable legal exceptions and the platform terms continue to govern. This notice neither transfers rights nor establishes a confidentiality agreement. It makes no exclusive claim to mathematical facts, ideas, definitions or methods. [Third-party materials](THIRD_PARTY.md) remain subject to their own terms. Dependencies are retrieved separately.
+The [MIT License](LICENSE) covers the original Lean sources, including generated Lean code, verification scripts, build code and the code that implements the interactive pages. This includes the Python, shell, JavaScript and styling code. Include the copyright and permission notices in all copies or substantial portions of the software.
 
-## Attribution and provenance
+## Documentation and diagrams · CC BY 4.0
 
-Use [CITATION.cff](CITATION.cff) for the manuscript attribution and identify the revision actually checked. Permission to cite unpublished material should be settled before disclosure. Do not assign a public release date, DOI or peer-review status to this private copy.
+The companion’s original documentation and illustrations are licensed under [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/). This includes the README, explanatory guides, narrative text in the project pages, [the region diagram](regions.svg) and the companion’s interactive illustration. The [full license](LICENSE-CC-BY-4.0.txt) is included.
 
-The [reference inventory](reference/SHA256SUMS) identifies the three privately held manuscript artifacts. The [source lock](source-lock.json) identifies the verification inputs. Hashes support comparisons of file contents. They cannot determine authorship, ownership or priority.
+When sharing this material, credit the creators, retain the applicable notices, link to the source and license where practicable, and indicate changes. For example, a redrawn diagram could carry the following credit.
+
+> Adapted from Shuo Tan and Syed A. Jafar, [TIN Lean companion, V10](https://doi.org/10.5281/zenodo.25643783), © 2026 The TIN Lean contributors, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Colors and labels changed.
+
+## Manuscript · All rights reserved
+
+The [V10 paper](https://doi.org/10.5281/zenodo.25643817), *Treating Interference as Noise Beyond the Quarter Disk in the Two-User Gaussian Interference Channel*, is a separate work. Its copyright remains with the respective rights holders. The licenses above exclude the manuscript, its source, text and figures. Public access to the PDF grants no additional reuse license. Applicable statutory exceptions and any separate permissions remain in effect.
+
+## Third-party material and provenance
+
+[Third-party material](THIRD_PARTY.md) remains subject to its own terms. In particular, the licenses above do not extend to separately fetched packages or excerpts owned by others. This notice makes no exclusive claim to mathematical facts, ideas or methods.
+
+The [paper guide](docs/Paper.md) identifies the paper versions. The [source lock](source-lock.json) identifies the verification inputs. Use [CITATION.cff](CITATION.cff) for the author order and version identifiers.
 
 ## Research tools
 

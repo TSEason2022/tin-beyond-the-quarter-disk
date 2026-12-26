@@ -1,7 +1,7 @@
 # Treating Interference as Noise Beyond the Quarter Disk in the Two-User Gaussian Interference Channel
 
 **Shuo Tan and Syed A. Jafar** · University of California, Irvine  
-Private research companion · V10 · Lean 4.36.0
+Lean 4.36.0 · V10 · [Read the paper (PDF)](https://zenodo.org/records/25643817/files/TIN-Beyond-the-Quarter-Disk-v10-main-results.pdf?download=1) · [Download the proofs (ZIP)](https://zenodo.org/records/25643783/files/TIN-Lean-V10.zip?download=1)
 
 [Main results](docs/Results.md) · [Lean statements](TIN/V10.lean) · [Paper to proof](docs/Paper.md) · [Reproduce the checks](docs/Reproduce.md)
 
@@ -48,7 +48,7 @@ The four main results have proofs independent of Wydaeghe [10]. The [refined wea
 
 ## Read or reproduce the verification
 
-[Download the private copy](https://github.com/TSEason2022/tin-beyond-the-quarter-disk/archive/refs/heads/main.zip) and extract it. Open `index.html` locally to explore the diagram, or `evidence/Index.html` to search theorem statements, source locations and axioms. Both pages work offline.
+[Download the V10 archive](https://zenodo.org/records/25643783/files/TIN-Lean-V10.zip?download=1) and extract it. Open `index.html` locally to explore the diagram, or `evidence/Index.html` to search theorem statements, source locations and axioms. Both pages work offline.
 
 With Git, Elan and Python 3.12 available, run these commands from the project directory.
 
@@ -61,6 +61,13 @@ The [recorded run](evidence/summary.json) passed all 21 steps. It indexed 2,421 
 
 The [paper guide](docs/Paper.md) identifies alternative proof routes and computed figure values. The [arithmetic checks](evidence/finite.json) and interactive diagram are separate from the Lean proofs. Matching the formal statements to the intended manuscript claims requires mathematical review.
 
-## Attribution and access
+## Citation and reuse
 
-Please keep this copy private. [Citation metadata](CITATION.cff) preserves the author order. [Rights and permitted access](COPYRIGHT.md) and [third-party sources](THIRD_PARTY.md) describe the terms and provenance. No public license is granted. The [manuscript fingerprints](reference/SHA256SUMS) identify the separately held originals. The [file inventory](SHA256SUMS) covers all other files in this snapshot.
+Cite Shuo Tan and Syed A. Jafar in the order given in [CITATION.cff](CITATION.cff). The paper and its formalization have separate identifiers.
+
+| Work | Version DOI | Terms |
+|---|---|---|
+| Preprint | [10.5281/zenodo.25643817](https://doi.org/10.5281/zenodo.25643817) | All rights reserved, including the manuscript figures |
+| Lean companion | [10.5281/zenodo.25643783](https://doi.org/10.5281/zenodo.25643783) | [MIT](LICENSE) for original code · [CC BY 4.0](LICENSE-CC-BY-4.0.txt) for original documentation and diagrams |
+
+See [Copyright and licensing](COPYRIGHT.md) for the scope of each license and an attribution example. [Third-party sources](THIRD_PARTY.md) retain their own terms. The [file inventory](SHA256SUMS) covers this release. The [paper guide](docs/Paper.md) distinguishes the original manuscript fingerprints from the deposited PDF.
