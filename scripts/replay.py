@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Replay the V10 finite Python certificates. Emit a single JSON report."""
+"""Replay the finite Python certificates. Emit a single JSON report."""
 import hashlib
 import json
 from pathlib import Path
@@ -26,9 +26,9 @@ def sha(data):
 
 
 def load():
-    """Verify the pinned V10 manifest and all referenced files before execution."""
+    """Verify the pinned manifest and all referenced files before execution."""
     manifest = (ARCHIVE / "SHA256SUMS").read_bytes()
-    require(sha(manifest) == MANIFEST_SHA256, "Unexpected V10 manifest")
+    require(sha(manifest) == MANIFEST_SHA256, "Unexpected manifest")
     entries = [line.split("  ") for line in manifest.decode("ascii").splitlines()]
     expected = {"README.md", *WITNESSES}
     expected.update(name + ext for name in CHECKS for ext in (".py", ".log"))
@@ -44,7 +44,7 @@ def load():
 
 def run(files, name, altered=None):
     """Run one original script with only the two JSON files beside it."""
-    with tempfile.TemporaryDirectory(prefix="tin-v10-") as directory:
+    with tempfile.TemporaryDirectory(prefix="tin-replay-") as directory:
         work = Path(directory)
         script = name + ".py"
         (work / script).write_bytes(files[script])

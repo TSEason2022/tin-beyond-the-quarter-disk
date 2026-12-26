@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build reports/Index.html from the V10 audit reports. No network or packages."""
+"""Build reports/Index.html from the audit reports. No network or packages."""
 import argparse
 from collections import Counter
 from html import escape
@@ -241,7 +241,7 @@ SUBJECTS = {
     "UniformFirst": "Uniform expansion of the first margin",
     "UniformSecond": "Uniform expansion of the second logarithmic margin",
     "Users": "Achievable rate pairs under per-codeword power constraints",
-    "V10": "Theorems 1–4 on the sum capacity of the Gaussian interference channel",
+    "Theorems": "Theorems 1–4 on the sum capacity of the Gaussian interference channel",
     "VarianceKL": "Relative entropy under changes of reference variance",
     "Variational": "Variational sufficiency for a finite input law",
     "WeakConstant": "Almost everywhere constancy from vanishing weak derivatives",
@@ -366,11 +366,11 @@ footer p{max-width:94ch;margin:0 0 8px}
 </head>
 <body>
 <header><div class="wrap">
-<div class="mast"><strong>TIN beyond the quarter disk · V10</strong><span class="status $state">$status</span></div>
+<div class="mast"><strong>TIN beyond the quarter disk</strong><span class="status $state">$status</span></div>
 <div class="intro"><h1>Theorem index</h1>
 <dl class="stats"><div><dt>Named results</dt><dd>$total</dd></div>
 <div><dt>Audit targets</dt><dd>$selected</dd></div><div><dt>Modules</dt><dd>$modules</dd></div></dl></div>
-<p>Start with <a href="#TIN.V10.theorem_one">Theorems 1–4</a> on treating interference as noise.
+<p>Start with <a href="#TIN.Theorems.theorem_one">Theorems 1–4</a> on treating interference as noise.
 Each entry gives the statement checked by Lean, including its hypotheses.
 Theorem 4 requires the chosen kernels to satisfy the row inequalities and the nonnegative tail conditions.</p>
 </div></header>
@@ -382,7 +382,7 @@ Theorem 4 requires the chosen kernels to satisfy the row inequalities and the no
 <label class="tick"><input id="target" type="checkbox" aria-controls="results">Audit targets only</label>
 </form>
 <nav id="jump" hidden aria-label="Filter by paper section"><span>Browse</span>
-<button type="button" data-go="V10">Main theorems</button>
+<button type="button" data-go="Theorems">Main theorems</button>
 <button type="button" data-go="LemmaOne">Lemma 1</button>
 <button type="button" data-go="GaussianBenchmark">Proposition 1</button>
 <button type="button" data-go="PhysicalTwo">Proposition 2</button>
@@ -496,8 +496,8 @@ def build(root):
     declarations = read(reports / "declarations.json")
     targets = {(d["module"], d["name"]) for d in manifest["targets"]}
     entries = [d for d in declarations if d.get("public") is True and "line" in d]
-    first = ["V10.theorem_one","V10.axis","V10.theorem_two","V10.theorem_three","V10.theorem_four",
-             "V10.theorem_four_lp","LemmaOne.characterization","GaussianBenchmark.benchmark_iff",
+    first = ["Theorems.theorem_one","Theorems.axis","Theorems.theorem_two","Theorems.theorem_three","Theorems.theorem_four",
+             "Theorems.theorem_four_lp","LemmaOne.characterization","GaussianBenchmark.benchmark_iff",
              "PhysicalTwo.proposition_two","TransitionAxes.proposition_three","GeneralPath.proposition4",
              "MatrixBoxes.corollary_one","MatrixBoxes.corollary_ten","Rectangles.rectangles",
              "TableWitness.gains","Wydaeghe.eventual","Wydaeghe.gap_limit"]

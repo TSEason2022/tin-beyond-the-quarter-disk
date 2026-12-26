@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Extract V10 pure-pair upper witnesses and regenerate TIN/PurePairs.lean.
+"""Extract pure-pair upper witnesses and regenerate TIN/PurePairs.lean.
 
 The pinned independent checker evaluates each path at the common knots
 using exact rational arithmetic. We retain one positive knot and the

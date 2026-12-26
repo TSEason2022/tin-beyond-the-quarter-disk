@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Replay the Lean and V10 checks with Python's standard library."""
+"""Replay the Lean and certificate checks with Python's standard library."""
 from collections import Counter
 from concurrent.futures import ThreadPoolExecutor
 import argparse, hashlib, json, os, platform, re, subprocess, sys, time
@@ -68,14 +68,14 @@ def check_sources():
     # This distribution pins the exact manuscript inventory. Its three
     # restricted files are held separately by the authors.
     ref=Path("reference/SHA256SUMS")
-    require(sha(ref)=="d7212b7b10e40b2d0b30d3099f2c2f00aacf3c9df842388ae57338a885d768f1",
-            "Wrong V10 reference inventory")
+    require(sha(ref)=="57bc0ba9834b3fb0cb6cc2e4f5937a8c902a7d3af03ac0505389c8ada3992c75",
+            "Wrong reference inventory")
     require({p.name for p in ref.parent.iterdir() if not p.name.startswith(".")}=={ref.name},
             "Keep manuscript files outside this repository")
     entries=ref.read_text().splitlines()
     require(len(entries)==3 and len(set(entries))==3 and all(
         re.fullmatch(r"[a-f0-9]{64}  [a-zA-Z0-9.-]+",s) for s in entries),"Bad reference digest")
-    summary.update(reference_mode="V10 fingerprints only",paper_files_verified=False,
+    summary.update(reference_mode="Manuscript fingerprints only",paper_files_verified=False,
                    reference_inventory_sha256=sha(ref))
     before=snapshot()
     require(before==json.loads(Path("source-lock.json").read_text()),"Files differ from source-lock.json")
@@ -177,7 +177,7 @@ def verify(args):
         checks=proofs.inspect_result(listed,manifest,decls)
         save(OUT/"target-audit.json",dict(status="passed",targets=checks,n_targets=len(checks),
               method="Check owner and theorem kind, record the #check output, compare #print axioms with the aggregate audit."))
-        official=["TIN.V10","TIN.LemmaOne","TIN.GaussianBenchmark","TIN.PhysicalTwo",
+        official=["TIN.Theorems","TIN.LemmaOne","TIN.GaussianBenchmark","TIN.PhysicalTwo",
              "TIN.TransitionAxes","TIN.GeneralPath","TIN.MatrixBoxes","TIN.Rectangles",
              "TIN.Wydaeghe","Six.HighTheorem"]
         # A fresh process for each root avoids reusing any memory-mapped
