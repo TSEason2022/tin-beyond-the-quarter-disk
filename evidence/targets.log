@@ -1,18 +1,18 @@
-TIN.V10.theorem_one {u v : ℝ} (a b : Bool) (hu : 0 < u) (hv : 0 < v) :
+TIN.Theorems.theorem_one {u v : ℝ} (a b : Bool) (hu : 0 < u) (hv : 0 < v) :
   (TIN.Regions.Every (TIN.Model.Optimal (TIN.Operational.sumCapacity a b)) u v ↔ u ^ 2 + v ^ 2 ≤ 1) ∧
     (TIN.Regions.SomeChannel (TIN.Model.Optimal (TIN.Operational.sumCapacity a b)) u v ↔
         min u v < 1 ∨ max u v < √(Real.exp 1)) ∧
       (TIN.Regions.Every (TIN.Encoding.ByRows (TIN.Operational.family a b)) u v ↔ u ^ 2 + v ^ 2 ≤ 1) ∧
         (TIN.Regions.SomeChannel (TIN.Encoding.ByRows (TIN.Operational.family a b)) u v ↔
           min u v < 1 ∨ max u v < √(Real.exp 1))
-'TIN.V10.theorem_one' depends on axioms: [propext, Classical.choice, Quot.sound]
-TIN.V10.axis {u v : ℝ} (a b : Bool) (hu : 0 ≤ u) (hv : 0 ≤ v) (hz : u = 0 ∨ v = 0) :
+'TIN.Theorems.theorem_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.Theorems.axis {u v : ℝ} (a b : Bool) (hu : 0 ≤ u) (hv : 0 ≤ v) (hz : u = 0 ∨ v = 0) :
   (TIN.Regions.Every (TIN.Model.Optimal (TIN.Operational.sumCapacity a b)) u v ↔ max u v ≤ 1) ∧
     (TIN.Regions.SomeChannel (TIN.Model.Optimal (TIN.Operational.sumCapacity a b)) u v ↔ max u v ≤ 1) ∧
       (TIN.Regions.Every (TIN.Encoding.ByRows (TIN.Operational.family a b)) u v ↔ max u v ≤ 1) ∧
         (TIN.Regions.SomeChannel (TIN.Encoding.ByRows (TIN.Operational.family a b)) u v ↔ max u v ≤ 1)
-'TIN.V10.axis' depends on axioms: [propext, Classical.choice, Quot.sound]
-TIN.V10.theorem_two (a b : Bool) :
+'TIN.Theorems.axis' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.Theorems.theorem_two (a b : Bool) :
   (∀ (g P : ℝ),
       0 ≤ g →
         0 < P →
@@ -23,9 +23,9 @@ TIN.V10.theorem_two (a b : Bool) :
       Filter.Tendsto (fun g => g ^ 3 * TIN.Asymptotic.P_W g) (nhdsWithin 0 (Set.Ioi 0)) (nhds √(Real.exp 1)) ∧
         Filter.Tendsto (fun g => g ^ 3 * TIN.Symmetric.P_star (TIN.Operational.sumCapacity a b) g)
           (nhdsWithin 0 (Set.Ioi 0)) (nhds √(Real.exp 1))
-'TIN.V10.theorem_two' depends on axioms: [propext, Classical.choice, Quot.sound]
-TIN.V10.theorem_three {c : TIN.Deficits.Channel} {g₁ g₂ : ℝ} (hg₁ : g₁ ^ 2 = c.q₁) (hg₂ : g₂ ^ 2 = c.q₂) (hp : 0 < c.P₁)
-  (hq : 0 < c.P₂) (h₁ : 0 < c.q₁) (h₂ : 0 < c.q₂)
+'TIN.Theorems.theorem_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.Theorems.theorem_three {c : TIN.Deficits.Channel} {g₁ g₂ : ℝ} (hg₁ : g₁ ^ 2 = c.q₁) (hg₂ : g₂ ^ 2 = c.q₂)
+  (hp : 0 < c.P₁) (hq : 0 < c.P₂) (h₁ : 0 < c.q₁) (h₂ : 0 < c.q₂)
   (ho : TIN.Coordinates.signalFraction c.P₂ c.q₁ c.P₁ ≤ TIN.Coordinates.signalFraction c.P₁ c.q₂ c.P₂) :
   have pass :=
     TIN.Weights.closedTest (TIN.Coordinates.signalFraction c.P₁ c.q₂ c.P₂)
@@ -34,29 +34,29 @@ TIN.V10.theorem_three {c : TIN.Deficits.Channel} {g₁ g₂ : ℝ} (hg₁ : g₁
   (TIN.Weighted.W c (TIN.PhysicalCode.Full c g₁ g₂) ↔ pass) ∧
     (TIN.Weighted.W c (TIN.DiagonalSufficiency.Diagonal c g₁ g₂) ↔ pass) ∧
       (pass → sSup (TIN.Operational.ratesFor c g₁ g₂) = c.rate)
-'TIN.V10.theorem_three' depends on axioms: [propext, Classical.choice, Quot.sound]
-TIN.V10.theorem_four.{u_1} {c : TIN.Deficits.Channel} {g₁ g₂ t : ℝ} {L : Fin 2 → Type u_1} [(i : Fin 2) → Fintype (L i)]
-  {K : (i : Fin 2) → L i → Fin 2 → TIN.MeasureTails.Kernel t} {w : (i : Fin 2) → L i → ℝ} (hg₁ : g₁ ^ 2 = c.q₁)
-  (hg₂ : g₂ ^ 2 = c.q₂) (hp : 0 < c.P₁) (hq : 0 < c.P₂) (rows : TIN.KernelCapacity.Rows c g₁ g₂ K)
+'TIN.Theorems.theorem_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.Theorems.theorem_four.{u_1} {c : TIN.Deficits.Channel} {g₁ g₂ t : ℝ} {L : Fin 2 → Type u_1}
+  [(i : Fin 2) → Fintype (L i)] {K : (i : Fin 2) → L i → Fin 2 → TIN.MeasureTails.Kernel t} {w : (i : Fin 2) → L i → ℝ}
+  (hg₁ : g₁ ^ 2 = c.q₁) (hg₂ : g₂ ^ 2 = c.q₂) (hp : 0 < c.P₁) (hq : 0 < c.P₂) (rows : TIN.KernelCapacity.Rows c g₁ g₂ K)
   (hw : TIN.CapacityTail.Feasible K w) : sSup (TIN.Operational.ratesFor c g₁ g₂) = c.rate
-'TIN.V10.theorem_four' depends on axioms: [propext, Classical.choice, Quot.sound]
-TIN.V10.theorem_four_lp.{u_1} {t : ℝ} {L : Fin 2 → Type u_1} [(i : Fin 2) → Fintype (L i)] (P : TIN.KernelLP.Family t L)
-  (w : (i : Fin 2) → L i → ℝ) (ht : t ∈ Set.Ico 0 1) :
+'TIN.Theorems.theorem_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.Theorems.theorem_four_lp.{u_1} {t : ℝ} {L : Fin 2 → Type u_1} [(i : Fin 2) → Fintype (L i)]
+  (P : TIN.KernelLP.Family t L) (w : (i : Fin 2) → L i → ℝ) (ht : t ∈ Set.Ico 0 1) :
   TIN.CapacityTail.Feasible (TIN.KernelLP.kernels P) w ↔
     (∀ (i : Fin 2) (l : L i), 0 ≤ w i l) ∧ (∀ (i : Fin 2), ∑ l, w i l = 1) ∧ TIN.KernelLP.Checks P w ⋯
-'TIN.V10.theorem_four_lp' depends on axioms: [propext, Classical.choice, Quot.sound]
-TIN.V10.coding {c : TIN.Deficits.Channel} {g₁ g₂ : ℝ} (hg₁ : g₁ ^ 2 = c.q₁) (hg₂ : g₂ ^ 2 = c.q₂) (hp : 0 < c.P₁)
+'TIN.Theorems.theorem_four_lp' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.Theorems.coding {c : TIN.Deficits.Channel} {g₁ g₂ : ℝ} (hg₁ : g₁ ^ 2 = c.q₁) (hg₂ : g₂ ^ 2 = c.q₂) (hp : 0 < c.P₁)
   (hq : 0 < c.P₂) : TIN.Encoding.Laws c (TIN.PhysicalCode.experiment c g₁ g₂)
-'TIN.V10.coding' depends on axioms: [propext, Classical.choice, Quot.sound]
-TIN.V10.symmetric_bounds (a b : Bool) {g : ℝ} (hg : 0 < g) (hg' : g < 1 / √2) :
+'TIN.Theorems.coding' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.Theorems.symmetric_bounds (a b : Bool) {g : ℝ} (hg : 0 < g) (hg' : g < 1 / √2) :
   TIN.Asymptotic.P_W g ≤ TIN.Symmetric.P_star (TIN.Operational.sumCapacity a b) g ∧
     TIN.Symmetric.P_star (TIN.Operational.sumCapacity a b) g ≤ TIN.Threshold.P_G g ∧
       TIN.Asymptotic.P_W g < TIN.Threshold.P_G g
-'TIN.V10.symmetric_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
-TIN.V10.asymptotically_sharp (a b : Bool) :
+'TIN.Theorems.symmetric_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.Theorems.asymptotically_sharp (a b : Bool) :
   Filter.Tendsto (fun g => TIN.Asymptotic.P_W g / TIN.Symmetric.P_star (TIN.Operational.sumCapacity a b) g)
     (nhdsWithin 0 (Set.Ioi 0)) (nhds 1)
-'TIN.V10.asymptotically_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TIN.Theorems.asymptotically_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
 TIN.LemmaOne.comparison.{u_1, u_3} {Ω : Type u_1} {E : Type u_3} [MeasurableSpace Ω] [NormedAddCommGroup E]
   [InnerProductSpace ℝ E] [FiniteDimensional ℝ E] [mE : MeasurableSpace E] [BorelSpace E] [StandardBorelSpace E]
   {m t k a : ℝ} {μ : MeasureTheory.Measure Ω} [MeasureTheory.IsProbabilityMeasure μ] {X Y : Ω → E} (hm : 0 < m)

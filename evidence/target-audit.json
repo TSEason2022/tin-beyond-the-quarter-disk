@@ -2788,6 +2788,96 @@
       "owner": "TIN.TestDensity",
       "status": "passed"
     },
+    "TIN.Theorems.asymptotically_sharp": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 91,
+      "owner": "TIN.Theorems",
+      "status": "passed"
+    },
+    "TIN.Theorems.axis": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 26,
+      "owner": "TIN.Theorems",
+      "status": "passed"
+    },
+    "TIN.Theorems.coding": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 21,
+      "owner": "TIN.Theorems",
+      "status": "passed"
+    },
+    "TIN.Theorems.symmetric_bounds": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 84,
+      "owner": "TIN.Theorems",
+      "status": "passed"
+    },
+    "TIN.Theorems.theorem_four": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 65,
+      "owner": "TIN.Theorems",
+      "status": "passed"
+    },
+    "TIN.Theorems.theorem_four_lp": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 76,
+      "owner": "TIN.Theorems",
+      "status": "passed"
+    },
+    "TIN.Theorems.theorem_one": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 33,
+      "owner": "TIN.Theorems",
+      "status": "passed"
+    },
+    "TIN.Theorems.theorem_three": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 53,
+      "owner": "TIN.Theorems",
+      "status": "passed"
+    },
+    "TIN.Theorems.theorem_two": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 43,
+      "owner": "TIN.Theorems",
+      "status": "passed"
+    },
     "TIN.Threshold.strict_thresholds": {
       "axioms": [
         "Classical.choice",
@@ -3066,96 +3156,6 @@
       ],
       "line": 55,
       "owner": "TIN.Users",
-      "status": "passed"
-    },
-    "TIN.V10.asymptotically_sharp": {
-      "axioms": [
-        "Classical.choice",
-        "Quot.sound",
-        "propext"
-      ],
-      "line": 91,
-      "owner": "TIN.V10",
-      "status": "passed"
-    },
-    "TIN.V10.axis": {
-      "axioms": [
-        "Classical.choice",
-        "Quot.sound",
-        "propext"
-      ],
-      "line": 26,
-      "owner": "TIN.V10",
-      "status": "passed"
-    },
-    "TIN.V10.coding": {
-      "axioms": [
-        "Classical.choice",
-        "Quot.sound",
-        "propext"
-      ],
-      "line": 21,
-      "owner": "TIN.V10",
-      "status": "passed"
-    },
-    "TIN.V10.symmetric_bounds": {
-      "axioms": [
-        "Classical.choice",
-        "Quot.sound",
-        "propext"
-      ],
-      "line": 84,
-      "owner": "TIN.V10",
-      "status": "passed"
-    },
-    "TIN.V10.theorem_four": {
-      "axioms": [
-        "Classical.choice",
-        "Quot.sound",
-        "propext"
-      ],
-      "line": 65,
-      "owner": "TIN.V10",
-      "status": "passed"
-    },
-    "TIN.V10.theorem_four_lp": {
-      "axioms": [
-        "Classical.choice",
-        "Quot.sound",
-        "propext"
-      ],
-      "line": 76,
-      "owner": "TIN.V10",
-      "status": "passed"
-    },
-    "TIN.V10.theorem_one": {
-      "axioms": [
-        "Classical.choice",
-        "Quot.sound",
-        "propext"
-      ],
-      "line": 33,
-      "owner": "TIN.V10",
-      "status": "passed"
-    },
-    "TIN.V10.theorem_three": {
-      "axioms": [
-        "Classical.choice",
-        "Quot.sound",
-        "propext"
-      ],
-      "line": 53,
-      "owner": "TIN.V10",
-      "status": "passed"
-    },
-    "TIN.V10.theorem_two": {
-      "axioms": [
-        "Classical.choice",
-        "Quot.sound",
-        "propext"
-      ],
-      "line": 43,
-      "owner": "TIN.V10",
       "status": "passed"
     },
     "TIN.VarianceKL.change": {

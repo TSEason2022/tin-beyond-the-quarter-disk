@@ -87,11 +87,11 @@ footer p{max-width:94ch;margin:0 0 8px}
 </head>
 <body>
 <header><div class="wrap">
-<div class="mast"><strong>TIN beyond the quarter disk · V10</strong><span class="status passed">Project checks passed</span></div>
+<div class="mast"><strong>TIN beyond the quarter disk</strong><span class="status passed">Project checks passed</span></div>
 <div class="intro"><h1>Theorem index</h1>
 <dl class="stats"><div><dt>Named results</dt><dd>2,421</dd></div>
 <div><dt>Audit targets</dt><dd>331</dd></div><div><dt>Modules</dt><dd>237</dd></div></dl></div>
-<p>Start with <a href="#TIN.V10.theorem_one">Theorems 1–4</a> on treating interference as noise.
+<p>Start with <a href="#TIN.Theorems.theorem_one">Theorems 1–4</a> on treating interference as noise.
 Each entry gives the statement checked by Lean, including its hypotheses.
 Theorem 4 requires the chosen kernels to satisfy the row inequalities and the nonnegative tail conditions.</p>
 </div></header>
@@ -306,6 +306,7 @@ Theorem 4 requires the chosen kernels to satisfy the row inequalities and the no
 <option value="TIN.Tails">TIN.Tails · Tail comparisons for finite atomic measures (5)</option>
 <option value="TIN.Tangent">TIN.Tangent · Inflection point of the two-level upper bound (22)</option>
 <option value="TIN.TestDensity">TIN.TestDensity · Gaussian estimation under a uniform curvature bound (7)</option>
+<option value="TIN.Theorems">TIN.Theorems · Theorems 1–4 on the sum capacity of the Gaussian interference channel (9)</option>
 <option value="TIN.Threshold">TIN.Threshold · Logarithmic and Gaussian power thresholds (23)</option>
 <option value="TIN.ThresholdDecoder">TIN.ThresholdDecoder · Deterministic threshold decoding (7)</option>
 <option value="TIN.ThresholdInterval">TIN.ThresholdInterval · The interval of TIN-optimal powers and its endpoint (11)</option>
@@ -326,7 +327,6 @@ Theorem 4 requires the chosen kernels to satisfy the row inequalities and the no
 <option value="TIN.UniformFirst">TIN.UniformFirst · Uniform expansion of the first margin (2)</option>
 <option value="TIN.UniformSecond">TIN.UniformSecond · Uniform expansion of the second logarithmic margin (2)</option>
 <option value="TIN.Users">TIN.Users · Achievable rate pairs under per-codeword power constraints (5)</option>
-<option value="TIN.V10">TIN.V10 · Theorems 1–4 on the sum capacity of the Gaussian interference channel (9)</option>
 <option value="TIN.VarianceKL">TIN.VarianceKL · Relative entropy under changes of reference variance (5)</option>
 <option value="TIN.Variational">TIN.Variational · Variational sufficiency for a finite input law (17)</option>
 <option value="TIN.WeakConstant">TIN.WeakConstant · Almost everywhere constancy from vanishing weak derivatives (3)</option>
@@ -339,7 +339,7 @@ Theorem 4 requires the chosen kernels to satisfy the row inequalities and the no
 <label class="tick"><input id="target" type="checkbox" aria-controls="results">Audit targets only</label>
 </form>
 <nav id="jump" hidden aria-label="Filter by paper section"><span>Browse</span>
-<button type="button" data-go="V10">Main theorems</button>
+<button type="button" data-go="Theorems">Main theorems</button>
 <button type="button" data-go="LemmaOne">Lemma 1</button>
 <button type="button" data-go="GaussianBenchmark">Proposition 1</button>
 <button type="button" data-go="PhysicalTwo">Proposition 2</button>
@@ -357,7 +357,7 @@ Theorem 4 requires the chosen kernels to satisfy the row inequalities and the no
 </div>
 <noscript>Search requires JavaScript. You can still expand each entry to read its statement.</noscript>
 <p id="empty" hidden>No matches. Try fewer search terms or reset the filters.</p>
-<section id="results" aria-label="Theorems and lemmas"><details id="TIN.V10.theorem_one" data-module="TIN.V10" data-target="1" open><summary><span class="name"><code>TIN.V10.theorem_one</code><span class="tag">Audit target</span></span><span class="meta"><code>TIN.V10</code> · Theorems 1–4 on the sum capacity of the Gaussian interference channel</span></summary><div class="body"><pre>∀ {u v : ℝ} (a b : Bool),
+<section id="results" aria-label="Theorems and lemmas"><details id="TIN.Theorems.theorem_one" data-module="TIN.Theorems" data-target="1" open><summary><span class="name"><code>TIN.Theorems.theorem_one</code><span class="tag">Audit target</span></span><span class="meta"><code>TIN.Theorems</code> · Theorems 1–4 on the sum capacity of the Gaussian interference channel</span></summary><div class="body"><pre>∀ {u v : ℝ} (a b : Bool),
   0 &lt; u →
     0 &lt; v →
       (TIN.Regions.Every (TIN.Model.Optimal (TIN.Operational.sumCapacity a b)) u v ↔
@@ -367,8 +367,8 @@ Theorem 4 requires the chosen kernels to satisfy the row inequalities and the no
           (TIN.Regions.Every (TIN.Encoding.ByRows (TIN.Operational.family a b)) u v ↔
               u ^ 2 + v ^ 2 ≤ 1) ∧
             (TIN.Regions.SomeChannel (TIN.Encoding.ByRows (TIN.Operational.family a b)) u v ↔
-              min u v &lt; 1 ∨ max u v &lt; √(Real.exp 1))</pre><div class="notes"><span>Source <code>TIN/V10.lean</code> · line 33</span><span>Axioms <code>propext, Classical.choice, Quot.sound</code></span><a href="#TIN.V10.theorem_one" aria-label="Permalink to TIN.V10.theorem_one">Permalink</a></div></div></details>
-<details id="TIN.V10.axis" data-module="TIN.V10" data-target="1"><summary><span class="name"><code>TIN.V10.axis</code><span class="tag">Audit target</span></span><span class="meta"><code>TIN.V10</code> · Theorems 1–4 on the sum capacity of the Gaussian interference channel</span></summary><div class="body"><pre>∀ {u v : ℝ} (a b : Bool),
+              min u v &lt; 1 ∨ max u v &lt; √(Real.exp 1))</pre><div class="notes"><span>Source <code>TIN/Theorems.lean</code> · line 33</span><span>Axioms <code>propext, Classical.choice, Quot.sound</code></span><a href="#TIN.Theorems.theorem_one" aria-label="Permalink to TIN.Theorems.theorem_one">Permalink</a></div></div></details>
+<details id="TIN.Theorems.axis" data-module="TIN.Theorems" data-target="1"><summary><span class="name"><code>TIN.Theorems.axis</code><span class="tag">Audit target</span></span><span class="meta"><code>TIN.Theorems</code> · Theorems 1–4 on the sum capacity of the Gaussian interference channel</span></summary><div class="body"><pre>∀ {u v : ℝ} (a b : Bool),
   0 ≤ u →
     0 ≤ v →
       u = 0 ∨ v = 0 →
@@ -379,8 +379,8 @@ Theorem 4 requires the chosen kernels to satisfy the row inequalities and the no
             (TIN.Regions.Every (TIN.Encoding.ByRows (TIN.Operational.family a b)) u v ↔
                 max u v ≤ 1) ∧
               (TIN.Regions.SomeChannel (TIN.Encoding.ByRows (TIN.Operational.family a b)) u v ↔
-                max u v ≤ 1)</pre><div class="notes"><span>Source <code>TIN/V10.lean</code> · line 26</span><span>Axioms <code>propext, Classical.choice, Quot.sound</code></span><a href="#TIN.V10.axis" aria-label="Permalink to TIN.V10.axis">Permalink</a></div></div></details>
-<details id="TIN.V10.theorem_two" data-module="TIN.V10" data-target="1"><summary><span class="name"><code>TIN.V10.theorem_two</code><span class="tag">Audit target</span></span><span class="meta"><code>TIN.V10</code> · Theorems 1–4 on the sum capacity of the Gaussian interference channel</span></summary><div class="body"><pre>∀ (a b : Bool),
+                max u v ≤ 1)</pre><div class="notes"><span>Source <code>TIN/Theorems.lean</code> · line 26</span><span>Axioms <code>propext, Classical.choice, Quot.sound</code></span><a href="#TIN.Theorems.axis" aria-label="Permalink to TIN.Theorems.axis">Permalink</a></div></div></details>
+<details id="TIN.Theorems.theorem_two" data-module="TIN.Theorems" data-target="1"><summary><span class="name"><code>TIN.Theorems.theorem_two</code><span class="tag">Audit target</span></span><span class="meta"><code>TIN.Theorems</code> · Theorems 1–4 on the sum capacity of the Gaussian interference channel</span></summary><div class="body"><pre>∀ (a b : Bool),
   (∀ (g P : ℝ),
       0 ≤ g →
         0 &lt; P →
@@ -394,8 +394,8 @@ Theorem 4 requires the chosen kernels to satisfy the row inequalities and the no
       Filter.Tendsto (fun g =&gt; g ^ 3 * TIN.Asymptotic.P_W g) (nhdsWithin 0 (Set.Ioi 0))
           (nhds √(Real.exp 1)) ∧
         Filter.Tendsto (fun g =&gt; g ^ 3 * TIN.Symmetric.P_star (TIN.Operational.sumCapacity a b) g)
-          (nhdsWithin 0 (Set.Ioi 0)) (nhds √(Real.exp 1))</pre><div class="notes"><span>Source <code>TIN/V10.lean</code> · line 43</span><span>Axioms <code>propext, Classical.choice, Quot.sound</code></span><a href="#TIN.V10.theorem_two" aria-label="Permalink to TIN.V10.theorem_two">Permalink</a></div></div></details>
-<details id="TIN.V10.theorem_three" data-module="TIN.V10" data-target="1"><summary><span class="name"><code>TIN.V10.theorem_three</code><span class="tag">Audit target</span></span><span class="meta"><code>TIN.V10</code> · Theorems 1–4 on the sum capacity of the Gaussian interference channel</span></summary><div class="body"><pre>∀ {c : TIN.Deficits.Channel} {g₁ g₂ : ℝ},
+          (nhdsWithin 0 (Set.Ioi 0)) (nhds √(Real.exp 1))</pre><div class="notes"><span>Source <code>TIN/Theorems.lean</code> · line 43</span><span>Axioms <code>propext, Classical.choice, Quot.sound</code></span><a href="#TIN.Theorems.theorem_two" aria-label="Permalink to TIN.Theorems.theorem_two">Permalink</a></div></div></details>
+<details id="TIN.Theorems.theorem_three" data-module="TIN.Theorems" data-target="1"><summary><span class="name"><code>TIN.Theorems.theorem_three</code><span class="tag">Audit target</span></span><span class="meta"><code>TIN.Theorems</code> · Theorems 1–4 on the sum capacity of the Gaussian interference channel</span></summary><div class="body"><pre>∀ {c : TIN.Deficits.Channel} {g₁ g₂ : ℝ},
   g₁ ^ 2 = c.q₁ →
     g₂ ^ 2 = c.q₂ →
       0 &lt; c.P₁ →
@@ -411,8 +411,8 @@ Theorem 4 requires the chosen kernels to satisfy the row inequalities and the no
                     (TIN.Coordinates.gainRatio c.q₂ c.q₁ c.P₂ c.P₁);
                 (TIN.Weighted.W c (TIN.PhysicalCode.Full c g₁ g₂) ↔ pass) ∧
                   (TIN.Weighted.W c (TIN.DiagonalSufficiency.Diagonal c g₁ g₂) ↔ pass) ∧
-                    (pass → sSup (TIN.Operational.ratesFor c g₁ g₂) = c.rate)</pre><div class="notes"><span>Source <code>TIN/V10.lean</code> · line 53</span><span>Axioms <code>propext, Classical.choice, Quot.sound</code></span><a href="#TIN.V10.theorem_three" aria-label="Permalink to TIN.V10.theorem_three">Permalink</a></div></div></details>
-<details id="TIN.V10.theorem_four" data-module="TIN.V10" data-target="1"><summary><span class="name"><code>TIN.V10.theorem_four</code><span class="tag">Audit target</span></span><span class="meta"><code>TIN.V10</code> · Theorems 1–4 on the sum capacity of the Gaussian interference channel</span></summary><div class="body"><pre>∀ {c : TIN.Deficits.Channel} {g₁ g₂ t : ℝ} {L : Fin 2 → Type u_1}
+                    (pass → sSup (TIN.Operational.ratesFor c g₁ g₂) = c.rate)</pre><div class="notes"><span>Source <code>TIN/Theorems.lean</code> · line 53</span><span>Axioms <code>propext, Classical.choice, Quot.sound</code></span><a href="#TIN.Theorems.theorem_three" aria-label="Permalink to TIN.Theorems.theorem_three">Permalink</a></div></div></details>
+<details id="TIN.Theorems.theorem_four" data-module="TIN.Theorems" data-target="1"><summary><span class="name"><code>TIN.Theorems.theorem_four</code><span class="tag">Audit target</span></span><span class="meta"><code>TIN.Theorems</code> · Theorems 1–4 on the sum capacity of the Gaussian interference channel</span></summary><div class="body"><pre>∀ {c : TIN.Deficits.Channel} {g₁ g₂ t : ℝ} {L : Fin 2 → Type u_1}
   [inst : (i : Fin 2) → Fintype (L i)] {K : (i : Fin 2) → L i → Fin 2 → TIN.MeasureTails.Kernel t}
   {w : (i : Fin 2) → L i → ℝ},
   g₁ ^ 2 = c.q₁ →
@@ -420,12 +420,12 @@ Theorem 4 requires the chosen kernels to satisfy the row inequalities and the no
       0 &lt; c.P₁ →
         0 &lt; c.P₂ →
           TIN.KernelCapacity.Rows c g₁ g₂ K →
-            TIN.CapacityTail.Feasible K w → sSup (TIN.Operational.ratesFor c g₁ g₂) = c.rate</pre><div class="notes"><span>Source <code>TIN/V10.lean</code> · line 65</span><span>Axioms <code>propext, Classical.choice, Quot.sound</code></span><a href="#TIN.V10.theorem_four" aria-label="Permalink to TIN.V10.theorem_four">Permalink</a></div></div></details>
-<details id="TIN.V10.theorem_four_lp" data-module="TIN.V10" data-target="1"><summary><span class="name"><code>TIN.V10.theorem_four_lp</code><span class="tag">Audit target</span></span><span class="meta"><code>TIN.V10</code> · Theorems 1–4 on the sum capacity of the Gaussian interference channel</span></summary><div class="body"><pre>∀ {t : ℝ} {L : Fin 2 → Type u_1} [inst : (i : Fin 2) → Fintype (L i)] (P : TIN.KernelLP.Family t L)
+            TIN.CapacityTail.Feasible K w → sSup (TIN.Operational.ratesFor c g₁ g₂) = c.rate</pre><div class="notes"><span>Source <code>TIN/Theorems.lean</code> · line 65</span><span>Axioms <code>propext, Classical.choice, Quot.sound</code></span><a href="#TIN.Theorems.theorem_four" aria-label="Permalink to TIN.Theorems.theorem_four">Permalink</a></div></div></details>
+<details id="TIN.Theorems.theorem_four_lp" data-module="TIN.Theorems" data-target="1"><summary><span class="name"><code>TIN.Theorems.theorem_four_lp</code><span class="tag">Audit target</span></span><span class="meta"><code>TIN.Theorems</code> · Theorems 1–4 on the sum capacity of the Gaussian interference channel</span></summary><div class="body"><pre>∀ {t : ℝ} {L : Fin 2 → Type u_1} [inst : (i : Fin 2) → Fintype (L i)] (P : TIN.KernelLP.Family t L)
   (w : (i : Fin 2) → L i → ℝ) (ht : t ∈ Set.Ico 0 1),
   TIN.CapacityTail.Feasible (TIN.KernelLP.kernels P) w ↔
     (∀ (i : Fin 2) (l : L i), 0 ≤ w i l) ∧
-      (∀ (i : Fin 2), ∑ l, w i l = 1) ∧ TIN.KernelLP.Checks P w ⋯</pre><div class="notes"><span>Source <code>TIN/V10.lean</code> · line 76</span><span>Axioms <code>propext, Classical.choice, Quot.sound</code></span><a href="#TIN.V10.theorem_four_lp" aria-label="Permalink to TIN.V10.theorem_four_lp">Permalink</a></div></div></details>
+      (∀ (i : Fin 2), ∑ l, w i l = 1) ∧ TIN.KernelLP.Checks P w ⋯</pre><div class="notes"><span>Source <code>TIN/Theorems.lean</code> · line 76</span><span>Axioms <code>propext, Classical.choice, Quot.sound</code></span><a href="#TIN.Theorems.theorem_four_lp" aria-label="Permalink to TIN.Theorems.theorem_four_lp">Permalink</a></div></div></details>
 <details id="TIN.LemmaOne.characterization" data-module="TIN.LemmaOne" data-target="1"><summary><span class="name"><code>TIN.LemmaOne.characterization</code><span class="tag">Audit target</span></span><span class="meta"><code>TIN.LemmaOne</code> · Sharp receiver comparison for square-integrable inputs</span></summary><div class="body"><pre>∀ {m t k a : ℝ},
   0 &lt; m →
     0 &lt; t →
@@ -14803,6 +14803,19 @@ have t := q * (1 + m);
                       TIN.HeatPrediction.posterior e ρ u s y ^
                         2 ∂(TIN.HeatBoundary.law ρ).conv (TIN.KernelDPI.white E s) ≤
                     v / (v + s) * ∫ (y : E), u y ^ 2 ∂TIN.HeatBoundary.law ρ</pre><div class="notes"><span>Source <code>TIN/TestDensity.lean</code> · line 340</span><span>Axioms <code>propext, Classical.choice, Quot.sound</code></span><a href="#TIN.TestDensity.posterior_component" aria-label="Permalink to TIN.TestDensity.posterior_component">Permalink</a></div></div></details>
+<details id="TIN.Theorems.coding" data-module="TIN.Theorems" data-target="1"><summary><span class="name"><code>TIN.Theorems.coding</code><span class="tag">Audit target</span></span><span class="meta"><code>TIN.Theorems</code> · Theorems 1–4 on the sum capacity of the Gaussian interference channel</span></summary><div class="body"><pre>∀ {c : TIN.Deficits.Channel} {g₁ g₂ : ℝ},
+  g₁ ^ 2 = c.q₁ →
+    g₂ ^ 2 = c.q₂ → 0 &lt; c.P₁ → 0 &lt; c.P₂ → TIN.Encoding.Laws c (TIN.PhysicalCode.experiment c g₁ g₂)</pre><div class="notes"><span>Source <code>TIN/Theorems.lean</code> · line 21</span><span>Axioms <code>propext, Classical.choice, Quot.sound</code></span><a href="#TIN.Theorems.coding" aria-label="Permalink to TIN.Theorems.coding">Permalink</a></div></div></details>
+<details id="TIN.Theorems.symmetric_bounds" data-module="TIN.Theorems" data-target="1"><summary><span class="name"><code>TIN.Theorems.symmetric_bounds</code><span class="tag">Audit target</span></span><span class="meta"><code>TIN.Theorems</code> · Theorems 1–4 on the sum capacity of the Gaussian interference channel</span></summary><div class="body"><pre>∀ (a b : Bool) {g : ℝ},
+  0 &lt; g →
+    g &lt; 1 / √2 →
+      TIN.Asymptotic.P_W g ≤ TIN.Symmetric.P_star (TIN.Operational.sumCapacity a b) g ∧
+        TIN.Symmetric.P_star (TIN.Operational.sumCapacity a b) g ≤ TIN.Threshold.P_G g ∧
+          TIN.Asymptotic.P_W g &lt; TIN.Threshold.P_G g</pre><div class="notes"><span>Source <code>TIN/Theorems.lean</code> · line 84</span><span>Axioms <code>propext, Classical.choice, Quot.sound</code></span><a href="#TIN.Theorems.symmetric_bounds" aria-label="Permalink to TIN.Theorems.symmetric_bounds">Permalink</a></div></div></details>
+<details id="TIN.Theorems.asymptotically_sharp" data-module="TIN.Theorems" data-target="1"><summary><span class="name"><code>TIN.Theorems.asymptotically_sharp</code><span class="tag">Audit target</span></span><span class="meta"><code>TIN.Theorems</code> · Theorems 1–4 on the sum capacity of the Gaussian interference channel</span></summary><div class="body"><pre>∀ (a b : Bool),
+  Filter.Tendsto
+    (fun g =&gt; TIN.Asymptotic.P_W g / TIN.Symmetric.P_star (TIN.Operational.sumCapacity a b) g)
+    (nhdsWithin 0 (Set.Ioi 0)) (nhds 1)</pre><div class="notes"><span>Source <code>TIN/Theorems.lean</code> · line 91</span><span>Axioms <code>propext, Classical.choice, Quot.sound</code></span><a href="#TIN.Theorems.asymptotically_sharp" aria-label="Permalink to TIN.Theorems.asymptotically_sharp">Permalink</a></div></div></details>
 <details id="TIN.Threshold.twiceRate_eq_rate" data-module="TIN.Threshold" data-target="0"><summary><span class="name"><code>TIN.Threshold.twiceRate_eq_rate</code></span><span class="meta"><code>TIN.Threshold</code> · Logarithmic and Gaussian power thresholds</span></summary><div class="body"><pre>∀ (q x y : ℝ), TIN.Support.twiceRate q q x y = TIN.Gaussian.rate q x y</pre><div class="notes"><span>Source <code>TIN/Threshold.lean</code> · line 28</span><span>Axioms <code>propext, Classical.choice, Quot.sound</code></span><a href="#TIN.Threshold.twiceRate_eq_rate" aria-label="Permalink to TIN.Threshold.twiceRate_eq_rate">Permalink</a></div></div></details>
 <details id="TIN.Threshold.slope_eq_d" data-module="TIN.Threshold" data-target="0"><summary><span class="name"><code>TIN.Threshold.slope_eq_d</code></span><span class="meta"><code>TIN.Threshold</code> · Logarithmic and Gaussian power thresholds</span></summary><div class="body"><pre>∀ {P q : ℝ}, 0 ≤ P → 0 ≤ q → TIN.Support.slope q q P P = TIN.Gaussian.d P q</pre><div class="notes"><span>Source <code>TIN/Threshold.lean</code> · line 32</span><span>Axioms <code>propext, Classical.choice, Quot.sound</code></span><a href="#TIN.Threshold.slope_eq_d" aria-label="Permalink to TIN.Threshold.slope_eq_d">Permalink</a></div></div></details>
 <details id="TIN.Threshold.supports_iff" data-module="TIN.Threshold" data-target="0"><summary><span class="name"><code>TIN.Threshold.supports_iff</code></span><span class="meta"><code>TIN.Threshold</code> · Logarithmic and Gaussian power thresholds</span></summary><div class="body"><pre>∀ {P q : ℝ}, 0 ≤ P → 0 ≤ q → (TIN.Support.Supports q q P P ↔ TIN.Gaussian.Support P q)</pre><div class="notes"><span>Source <code>TIN/Threshold.lean</code> · line 40</span><span>Axioms <code>propext, Classical.choice, Quot.sound</code></span><a href="#TIN.Threshold.supports_iff" aria-label="Permalink to TIN.Threshold.supports_iff">Permalink</a></div></div></details>
@@ -15868,19 +15881,6 @@ have t := q * (1 + m);
 <details id="TIN.Users.le_sumCapacity_of_ne_zero" data-module="TIN.Users" data-target="1"><summary><span class="name"><code>TIN.Users.le_sumCapacity_of_ne_zero</code><span class="tag">Audit target</span></span><span class="meta"><code>TIN.Users</code> · Achievable rate pairs under per-codeword power constraints</span></summary><div class="body"><pre>∀ {R g₁ g₂ P Q : ℝ},
   R ∈ TIN.Expurgate.PeakRates g₁ g₂ P Q →
     Letters.Operational.sumCapacity g₂ g₁ P Q ≠ 0 → R ≤ Letters.Operational.sumCapacity g₂ g₁ P Q</pre><div class="notes"><span>Source <code>TIN/Users.lean</code> · line 77</span><span>Axioms <code>propext, Classical.choice, Quot.sound</code></span><a href="#TIN.Users.le_sumCapacity_of_ne_zero" aria-label="Permalink to TIN.Users.le_sumCapacity_of_ne_zero">Permalink</a></div></div></details>
-<details id="TIN.V10.coding" data-module="TIN.V10" data-target="1"><summary><span class="name"><code>TIN.V10.coding</code><span class="tag">Audit target</span></span><span class="meta"><code>TIN.V10</code> · Theorems 1–4 on the sum capacity of the Gaussian interference channel</span></summary><div class="body"><pre>∀ {c : TIN.Deficits.Channel} {g₁ g₂ : ℝ},
-  g₁ ^ 2 = c.q₁ →
-    g₂ ^ 2 = c.q₂ → 0 &lt; c.P₁ → 0 &lt; c.P₂ → TIN.Encoding.Laws c (TIN.PhysicalCode.experiment c g₁ g₂)</pre><div class="notes"><span>Source <code>TIN/V10.lean</code> · line 21</span><span>Axioms <code>propext, Classical.choice, Quot.sound</code></span><a href="#TIN.V10.coding" aria-label="Permalink to TIN.V10.coding">Permalink</a></div></div></details>
-<details id="TIN.V10.symmetric_bounds" data-module="TIN.V10" data-target="1"><summary><span class="name"><code>TIN.V10.symmetric_bounds</code><span class="tag">Audit target</span></span><span class="meta"><code>TIN.V10</code> · Theorems 1–4 on the sum capacity of the Gaussian interference channel</span></summary><div class="body"><pre>∀ (a b : Bool) {g : ℝ},
-  0 &lt; g →
-    g &lt; 1 / √2 →
-      TIN.Asymptotic.P_W g ≤ TIN.Symmetric.P_star (TIN.Operational.sumCapacity a b) g ∧
-        TIN.Symmetric.P_star (TIN.Operational.sumCapacity a b) g ≤ TIN.Threshold.P_G g ∧
-          TIN.Asymptotic.P_W g &lt; TIN.Threshold.P_G g</pre><div class="notes"><span>Source <code>TIN/V10.lean</code> · line 84</span><span>Axioms <code>propext, Classical.choice, Quot.sound</code></span><a href="#TIN.V10.symmetric_bounds" aria-label="Permalink to TIN.V10.symmetric_bounds">Permalink</a></div></div></details>
-<details id="TIN.V10.asymptotically_sharp" data-module="TIN.V10" data-target="1"><summary><span class="name"><code>TIN.V10.asymptotically_sharp</code><span class="tag">Audit target</span></span><span class="meta"><code>TIN.V10</code> · Theorems 1–4 on the sum capacity of the Gaussian interference channel</span></summary><div class="body"><pre>∀ (a b : Bool),
-  Filter.Tendsto
-    (fun g =&gt; TIN.Asymptotic.P_W g / TIN.Symmetric.P_star (TIN.Operational.sumCapacity a b) g)
-    (nhdsWithin 0 (Set.Ioi 0)) (nhds 1)</pre><div class="notes"><span>Source <code>TIN/V10.lean</code> · line 91</span><span>Axioms <code>propext, Classical.choice, Quot.sound</code></span><a href="#TIN.V10.asymptotically_sharp" aria-label="Permalink to TIN.V10.asymptotically_sharp">Permalink</a></div></div></details>
 <details id="TIN.VarianceKL.continuous_Z" data-module="TIN.VarianceKL" data-target="0"><summary><span class="name"><code>TIN.VarianceKL.continuous_Z</code></span><span class="meta"><code>TIN.VarianceKL</code> · Relative entropy under changes of reference variance</span></summary><div class="body"><pre>∀ (E : Type u_1) [inst : NormedAddCommGroup E] [inst_1 : InnerProductSpace ℝ E],
   ContinuousOn (TIN.VarianceKL.Z E) (Set.Ioi 0)</pre><div class="notes"><span>Source <code>TIN/VarianceKL.lean</code> · line 32</span><span>Axioms <code>propext, Classical.choice, Quot.sound</code></span><a href="#TIN.VarianceKL.continuous_Z" aria-label="Permalink to TIN.VarianceKL.continuous_Z">Permalink</a></div></div></details>
 <details id="TIN.VarianceKL.llr_change" data-module="TIN.VarianceKL" data-target="0"><summary><span class="name"><code>TIN.VarianceKL.llr_change</code></span><span class="meta"><code>TIN.VarianceKL</code> · Relative entropy under changes of reference variance</span></summary><div class="body"><pre>∀ {E : Type u_1} [inst : NormedAddCommGroup E] [inst_1 : InnerProductSpace ℝ E]

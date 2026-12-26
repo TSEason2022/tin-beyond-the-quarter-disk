@@ -50743,6 +50743,123 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "line": 21,
+    "module": "TIN.Theorems",
+    "name": "TIN.Theorems.coding",
+    "public": true,
+    "target": true,
+    "type": "∀ {c : TIN.Deficits.Channel} {g₁ g₂ : ℝ},\n  g₁ ^ 2 = c.q₁ →\n    g₂ ^ 2 = c.q₂ → 0 < c.P₁ → 0 < c.P₂ → TIN.Encoding.Laws c (TIN.PhysicalCode.experiment c g₁ g₂)"
+  },
+  {
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 26,
+    "module": "TIN.Theorems",
+    "name": "TIN.Theorems.axis",
+    "public": true,
+    "target": true,
+    "type": "∀ {u v : ℝ} (a b : Bool),\n  0 ≤ u →\n    0 ≤ v →\n      u = 0 ∨ v = 0 →\n        (TIN.Regions.Every (TIN.Model.Optimal (TIN.Operational.sumCapacity a b)) u v ↔\n            max u v ≤ 1) ∧\n          (TIN.Regions.SomeChannel (TIN.Model.Optimal (TIN.Operational.sumCapacity a b)) u v ↔\n              max u v ≤ 1) ∧\n            (TIN.Regions.Every (TIN.Encoding.ByRows (TIN.Operational.family a b)) u v ↔\n                max u v ≤ 1) ∧\n              (TIN.Regions.SomeChannel (TIN.Encoding.ByRows (TIN.Operational.family a b)) u v ↔\n                max u v ≤ 1)"
+  },
+  {
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 33,
+    "module": "TIN.Theorems",
+    "name": "TIN.Theorems.theorem_one",
+    "public": true,
+    "target": true,
+    "type": "∀ {u v : ℝ} (a b : Bool),\n  0 < u →\n    0 < v →\n      (TIN.Regions.Every (TIN.Model.Optimal (TIN.Operational.sumCapacity a b)) u v ↔\n          u ^ 2 + v ^ 2 ≤ 1) ∧\n        (TIN.Regions.SomeChannel (TIN.Model.Optimal (TIN.Operational.sumCapacity a b)) u v ↔\n            min u v < 1 ∨ max u v < √(Real.exp 1)) ∧\n          (TIN.Regions.Every (TIN.Encoding.ByRows (TIN.Operational.family a b)) u v ↔\n              u ^ 2 + v ^ 2 ≤ 1) ∧\n            (TIN.Regions.SomeChannel (TIN.Encoding.ByRows (TIN.Operational.family a b)) u v ↔\n              min u v < 1 ∨ max u v < √(Real.exp 1))"
+  },
+  {
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 43,
+    "module": "TIN.Theorems",
+    "name": "TIN.Theorems.theorem_two",
+    "public": true,
+    "target": true,
+    "type": "∀ (a b : Bool),\n  (∀ (g P : ℝ),\n      0 ≤ g →\n        0 < P →\n          TIN.Logarithmic.logarithmic P g →\n            TIN.Symmetric.capacity (TIN.Operational.sumCapacity a b) g P =\n              Real.log (1 + P / TIN.Logarithmic.B P (g ^ 2))) ∧\n    (∀ (g : ℝ),\n        0 < g →\n          g < 1 / √2 →\n            IsGreatest {P | 0 < P ∧ TIN.Logarithmic.logarithmic P g} (TIN.Asymptotic.P_W g)) ∧\n      Filter.Tendsto (fun g => g ^ 3 * TIN.Asymptotic.P_W g) (nhdsWithin 0 (Set.Ioi 0))\n          (nhds √(Real.exp 1)) ∧\n        Filter.Tendsto (fun g => g ^ 3 * TIN.Symmetric.P_star (TIN.Operational.sumCapacity a b) g)\n          (nhdsWithin 0 (Set.Ioi 0)) (nhds √(Real.exp 1))"
+  },
+  {
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 53,
+    "module": "TIN.Theorems",
+    "name": "TIN.Theorems.theorem_three",
+    "public": true,
+    "target": true,
+    "type": "∀ {c : TIN.Deficits.Channel} {g₁ g₂ : ℝ},\n  g₁ ^ 2 = c.q₁ →\n    g₂ ^ 2 = c.q₂ →\n      0 < c.P₁ →\n        0 < c.P₂ →\n          0 < c.q₁ →\n            0 < c.q₂ →\n              TIN.Coordinates.signalFraction c.P₂ c.q₁ c.P₁ ≤\n                  TIN.Coordinates.signalFraction c.P₁ c.q₂ c.P₂ →\n                have pass :=\n                  TIN.Weights.closedTest (TIN.Coordinates.signalFraction c.P₁ c.q₂ c.P₂)\n                    (TIN.Coordinates.signalFraction c.P₂ c.q₁ c.P₁)\n                    (TIN.Coordinates.gainRatio c.q₁ c.q₂ c.P₁ c.P₂)\n                    (TIN.Coordinates.gainRatio c.q₂ c.q₁ c.P₂ c.P₁);\n                (TIN.Weighted.W c (TIN.PhysicalCode.Full c g₁ g₂) ↔ pass) ∧\n                  (TIN.Weighted.W c (TIN.DiagonalSufficiency.Diagonal c g₁ g₂) ↔ pass) ∧\n                    (pass → sSup (TIN.Operational.ratesFor c g₁ g₂) = c.rate)"
+  },
+  {
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 65,
+    "module": "TIN.Theorems",
+    "name": "TIN.Theorems.theorem_four",
+    "public": true,
+    "target": true,
+    "type": "∀ {c : TIN.Deficits.Channel} {g₁ g₂ t : ℝ} {L : Fin 2 → Type u_1}\n  [inst : (i : Fin 2) → Fintype (L i)] {K : (i : Fin 2) → L i → Fin 2 → TIN.MeasureTails.Kernel t}\n  {w : (i : Fin 2) → L i → ℝ},\n  g₁ ^ 2 = c.q₁ →\n    g₂ ^ 2 = c.q₂ →\n      0 < c.P₁ →\n        0 < c.P₂ →\n          TIN.KernelCapacity.Rows c g₁ g₂ K →\n            TIN.CapacityTail.Feasible K w → sSup (TIN.Operational.ratesFor c g₁ g₂) = c.rate"
+  },
+  {
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 76,
+    "module": "TIN.Theorems",
+    "name": "TIN.Theorems.theorem_four_lp",
+    "public": true,
+    "target": true,
+    "type": "∀ {t : ℝ} {L : Fin 2 → Type u_1} [inst : (i : Fin 2) → Fintype (L i)] (P : TIN.KernelLP.Family t L)\n  (w : (i : Fin 2) → L i → ℝ) (ht : t ∈ Set.Ico 0 1),\n  TIN.CapacityTail.Feasible (TIN.KernelLP.kernels P) w ↔\n    (∀ (i : Fin 2) (l : L i), 0 ≤ w i l) ∧\n      (∀ (i : Fin 2), ∑ l, w i l = 1) ∧ TIN.KernelLP.Checks P w ⋯"
+  },
+  {
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 84,
+    "module": "TIN.Theorems",
+    "name": "TIN.Theorems.symmetric_bounds",
+    "public": true,
+    "target": true,
+    "type": "∀ (a b : Bool) {g : ℝ},\n  0 < g →\n    g < 1 / √2 →\n      TIN.Asymptotic.P_W g ≤ TIN.Symmetric.P_star (TIN.Operational.sumCapacity a b) g ∧\n        TIN.Symmetric.P_star (TIN.Operational.sumCapacity a b) g ≤ TIN.Threshold.P_G g ∧\n          TIN.Asymptotic.P_W g < TIN.Threshold.P_G g"
+  },
+  {
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 91,
+    "module": "TIN.Theorems",
+    "name": "TIN.Theorems.asymptotically_sharp",
+    "public": true,
+    "target": true,
+    "type": "∀ (a b : Bool),\n  Filter.Tendsto\n    (fun g => TIN.Asymptotic.P_W g / TIN.Symmetric.P_star (TIN.Operational.sumCapacity a b) g)\n    (nhdsWithin 0 (Set.Ioi 0)) (nhds 1)"
+  },
+  {
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "line": 28,
     "module": "TIN.Threshold",
     "name": "TIN.Threshold.twiceRate_eq_rate",
@@ -54542,123 +54659,6 @@
     "public": true,
     "target": true,
     "type": "∀ {R g₁ g₂ P Q : ℝ},\n  R ∈ TIN.Expurgate.PeakRates g₁ g₂ P Q →\n    Letters.Operational.sumCapacity g₂ g₁ P Q ≠ 0 → R ≤ Letters.Operational.sumCapacity g₂ g₁ P Q"
-  },
-  {
-    "axioms": [
-      "propext",
-      "Classical.choice",
-      "Quot.sound"
-    ],
-    "line": 21,
-    "module": "TIN.V10",
-    "name": "TIN.V10.coding",
-    "public": true,
-    "target": true,
-    "type": "∀ {c : TIN.Deficits.Channel} {g₁ g₂ : ℝ},\n  g₁ ^ 2 = c.q₁ →\n    g₂ ^ 2 = c.q₂ → 0 < c.P₁ → 0 < c.P₂ → TIN.Encoding.Laws c (TIN.PhysicalCode.experiment c g₁ g₂)"
-  },
-  {
-    "axioms": [
-      "propext",
-      "Classical.choice",
-      "Quot.sound"
-    ],
-    "line": 26,
-    "module": "TIN.V10",
-    "name": "TIN.V10.axis",
-    "public": true,
-    "target": true,
-    "type": "∀ {u v : ℝ} (a b : Bool),\n  0 ≤ u →\n    0 ≤ v →\n      u = 0 ∨ v = 0 →\n        (TIN.Regions.Every (TIN.Model.Optimal (TIN.Operational.sumCapacity a b)) u v ↔\n            max u v ≤ 1) ∧\n          (TIN.Regions.SomeChannel (TIN.Model.Optimal (TIN.Operational.sumCapacity a b)) u v ↔\n              max u v ≤ 1) ∧\n            (TIN.Regions.Every (TIN.Encoding.ByRows (TIN.Operational.family a b)) u v ↔\n                max u v ≤ 1) ∧\n              (TIN.Regions.SomeChannel (TIN.Encoding.ByRows (TIN.Operational.family a b)) u v ↔\n                max u v ≤ 1)"
-  },
-  {
-    "axioms": [
-      "propext",
-      "Classical.choice",
-      "Quot.sound"
-    ],
-    "line": 33,
-    "module": "TIN.V10",
-    "name": "TIN.V10.theorem_one",
-    "public": true,
-    "target": true,
-    "type": "∀ {u v : ℝ} (a b : Bool),\n  0 < u →\n    0 < v →\n      (TIN.Regions.Every (TIN.Model.Optimal (TIN.Operational.sumCapacity a b)) u v ↔\n          u ^ 2 + v ^ 2 ≤ 1) ∧\n        (TIN.Regions.SomeChannel (TIN.Model.Optimal (TIN.Operational.sumCapacity a b)) u v ↔\n            min u v < 1 ∨ max u v < √(Real.exp 1)) ∧\n          (TIN.Regions.Every (TIN.Encoding.ByRows (TIN.Operational.family a b)) u v ↔\n              u ^ 2 + v ^ 2 ≤ 1) ∧\n            (TIN.Regions.SomeChannel (TIN.Encoding.ByRows (TIN.Operational.family a b)) u v ↔\n              min u v < 1 ∨ max u v < √(Real.exp 1))"
-  },
-  {
-    "axioms": [
-      "propext",
-      "Classical.choice",
-      "Quot.sound"
-    ],
-    "line": 43,
-    "module": "TIN.V10",
-    "name": "TIN.V10.theorem_two",
-    "public": true,
-    "target": true,
-    "type": "∀ (a b : Bool),\n  (∀ (g P : ℝ),\n      0 ≤ g →\n        0 < P →\n          TIN.Logarithmic.logarithmic P g →\n            TIN.Symmetric.capacity (TIN.Operational.sumCapacity a b) g P =\n              Real.log (1 + P / TIN.Logarithmic.B P (g ^ 2))) ∧\n    (∀ (g : ℝ),\n        0 < g →\n          g < 1 / √2 →\n            IsGreatest {P | 0 < P ∧ TIN.Logarithmic.logarithmic P g} (TIN.Asymptotic.P_W g)) ∧\n      Filter.Tendsto (fun g => g ^ 3 * TIN.Asymptotic.P_W g) (nhdsWithin 0 (Set.Ioi 0))\n          (nhds √(Real.exp 1)) ∧\n        Filter.Tendsto (fun g => g ^ 3 * TIN.Symmetric.P_star (TIN.Operational.sumCapacity a b) g)\n          (nhdsWithin 0 (Set.Ioi 0)) (nhds √(Real.exp 1))"
-  },
-  {
-    "axioms": [
-      "propext",
-      "Classical.choice",
-      "Quot.sound"
-    ],
-    "line": 53,
-    "module": "TIN.V10",
-    "name": "TIN.V10.theorem_three",
-    "public": true,
-    "target": true,
-    "type": "∀ {c : TIN.Deficits.Channel} {g₁ g₂ : ℝ},\n  g₁ ^ 2 = c.q₁ →\n    g₂ ^ 2 = c.q₂ →\n      0 < c.P₁ →\n        0 < c.P₂ →\n          0 < c.q₁ →\n            0 < c.q₂ →\n              TIN.Coordinates.signalFraction c.P₂ c.q₁ c.P₁ ≤\n                  TIN.Coordinates.signalFraction c.P₁ c.q₂ c.P₂ →\n                have pass :=\n                  TIN.Weights.closedTest (TIN.Coordinates.signalFraction c.P₁ c.q₂ c.P₂)\n                    (TIN.Coordinates.signalFraction c.P₂ c.q₁ c.P₁)\n                    (TIN.Coordinates.gainRatio c.q₁ c.q₂ c.P₁ c.P₂)\n                    (TIN.Coordinates.gainRatio c.q₂ c.q₁ c.P₂ c.P₁);\n                (TIN.Weighted.W c (TIN.PhysicalCode.Full c g₁ g₂) ↔ pass) ∧\n                  (TIN.Weighted.W c (TIN.DiagonalSufficiency.Diagonal c g₁ g₂) ↔ pass) ∧\n                    (pass → sSup (TIN.Operational.ratesFor c g₁ g₂) = c.rate)"
-  },
-  {
-    "axioms": [
-      "propext",
-      "Classical.choice",
-      "Quot.sound"
-    ],
-    "line": 65,
-    "module": "TIN.V10",
-    "name": "TIN.V10.theorem_four",
-    "public": true,
-    "target": true,
-    "type": "∀ {c : TIN.Deficits.Channel} {g₁ g₂ t : ℝ} {L : Fin 2 → Type u_1}\n  [inst : (i : Fin 2) → Fintype (L i)] {K : (i : Fin 2) → L i → Fin 2 → TIN.MeasureTails.Kernel t}\n  {w : (i : Fin 2) → L i → ℝ},\n  g₁ ^ 2 = c.q₁ →\n    g₂ ^ 2 = c.q₂ →\n      0 < c.P₁ →\n        0 < c.P₂ →\n          TIN.KernelCapacity.Rows c g₁ g₂ K →\n            TIN.CapacityTail.Feasible K w → sSup (TIN.Operational.ratesFor c g₁ g₂) = c.rate"
-  },
-  {
-    "axioms": [
-      "propext",
-      "Classical.choice",
-      "Quot.sound"
-    ],
-    "line": 76,
-    "module": "TIN.V10",
-    "name": "TIN.V10.theorem_four_lp",
-    "public": true,
-    "target": true,
-    "type": "∀ {t : ℝ} {L : Fin 2 → Type u_1} [inst : (i : Fin 2) → Fintype (L i)] (P : TIN.KernelLP.Family t L)\n  (w : (i : Fin 2) → L i → ℝ) (ht : t ∈ Set.Ico 0 1),\n  TIN.CapacityTail.Feasible (TIN.KernelLP.kernels P) w ↔\n    (∀ (i : Fin 2) (l : L i), 0 ≤ w i l) ∧\n      (∀ (i : Fin 2), ∑ l, w i l = 1) ∧ TIN.KernelLP.Checks P w ⋯"
-  },
-  {
-    "axioms": [
-      "propext",
-      "Classical.choice",
-      "Quot.sound"
-    ],
-    "line": 84,
-    "module": "TIN.V10",
-    "name": "TIN.V10.symmetric_bounds",
-    "public": true,
-    "target": true,
-    "type": "∀ (a b : Bool) {g : ℝ},\n  0 < g →\n    g < 1 / √2 →\n      TIN.Asymptotic.P_W g ≤ TIN.Symmetric.P_star (TIN.Operational.sumCapacity a b) g ∧\n        TIN.Symmetric.P_star (TIN.Operational.sumCapacity a b) g ≤ TIN.Threshold.P_G g ∧\n          TIN.Asymptotic.P_W g < TIN.Threshold.P_G g"
-  },
-  {
-    "axioms": [
-      "propext",
-      "Classical.choice",
-      "Quot.sound"
-    ],
-    "line": 91,
-    "module": "TIN.V10",
-    "name": "TIN.V10.asymptotically_sharp",
-    "public": true,
-    "target": true,
-    "type": "∀ (a b : Bool),\n  Filter.Tendsto\n    (fun g => TIN.Asymptotic.P_W g / TIN.Symmetric.P_star (TIN.Operational.sumCapacity a b) g)\n    (nhdsWithin 0 (Set.Ioi 0)) (nhds 1)"
   },
   {
     "axioms": [

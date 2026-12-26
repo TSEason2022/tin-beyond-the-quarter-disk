@@ -1,22 +1,22 @@
 import TIN
-#check TIN.V10.theorem_one
-#print axioms TIN.V10.theorem_one
-#check TIN.V10.axis
-#print axioms TIN.V10.axis
-#check TIN.V10.theorem_two
-#print axioms TIN.V10.theorem_two
-#check TIN.V10.theorem_three
-#print axioms TIN.V10.theorem_three
-#check TIN.V10.theorem_four
-#print axioms TIN.V10.theorem_four
-#check TIN.V10.theorem_four_lp
-#print axioms TIN.V10.theorem_four_lp
-#check TIN.V10.coding
-#print axioms TIN.V10.coding
-#check TIN.V10.symmetric_bounds
-#print axioms TIN.V10.symmetric_bounds
-#check TIN.V10.asymptotically_sharp
-#print axioms TIN.V10.asymptotically_sharp
+#check TIN.Theorems.theorem_one
+#print axioms TIN.Theorems.theorem_one
+#check TIN.Theorems.axis
+#print axioms TIN.Theorems.axis
+#check TIN.Theorems.theorem_two
+#print axioms TIN.Theorems.theorem_two
+#check TIN.Theorems.theorem_three
+#print axioms TIN.Theorems.theorem_three
+#check TIN.Theorems.theorem_four
+#print axioms TIN.Theorems.theorem_four
+#check TIN.Theorems.theorem_four_lp
+#print axioms TIN.Theorems.theorem_four_lp
+#check TIN.Theorems.coding
+#print axioms TIN.Theorems.coding
+#check TIN.Theorems.symmetric_bounds
+#print axioms TIN.Theorems.symmetric_bounds
+#check TIN.Theorems.asymptotically_sharp
+#print axioms TIN.Theorems.asymptotically_sharp
 #check TIN.LemmaOne.comparison
 #print axioms TIN.LemmaOne.comparison
 #check TIN.LemmaOne.fixed_dimension

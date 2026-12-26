@@ -9645,6 +9645,13 @@
     "theorems": 19,
     "unique": 19
   },
+  "TIN.Theorems": {
+    "codegen": 0,
+    "raw": 9,
+    "shared": 0,
+    "theorems": 9,
+    "unique": 9
+  },
   "TIN.Threshold": {
     "codegen": 0,
     "raw": 28,
@@ -9784,13 +9791,6 @@
     "shared": 0,
     "theorems": 5,
     "unique": 5
-  },
-  "TIN.V10": {
-    "codegen": 0,
-    "raw": 9,
-    "shared": 0,
-    "theorems": 9,
-    "unique": 9
   },
   "TIN.VarianceKL": {
     "codegen": 0,

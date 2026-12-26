@@ -470,7 +470,7 @@ REPLAY_MODULE TIN.LemmaOne raw=25 unique=25 theorems=21 shared=0 codegen=0
 REPLAY_MODULE TIN.LogCoordinates raw=22 unique=22 theorems=20 shared=0 codegen=0
 REPLAY_MODULE TIN.MainResults raw=6 unique=6 theorems=6 shared=0 codegen=0
 REPLAY_MODULE TIN.OneEdge raw=15 unique=15 theorems=12 shared=0 codegen=0
-REPLAY_MODULE TIN.V10 raw=9 unique=9 theorems=9 shared=0 codegen=0
+REPLAY_MODULE TIN.Theorems raw=9 unique=9 theorems=9 shared=0 codegen=0
 REPLAY_MODULE TIN.TableOld raw=31 unique=31 theorems=23 shared=0 codegen=0
 REPLAY_MODULE TIN.Opening raw=16 unique=16 theorems=14 shared=0 codegen=0
 REPLAY_MODULE TIN.PathLP raw=53 unique=53 theorems=42 shared=0 codegen=0

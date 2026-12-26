@@ -204,7 +204,7 @@
   "lean": "Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
   "lean_only": false,
   "leanchecker_modules": [
-    "TIN.V10",
+    "TIN.Theorems",
     "TIN.LemmaOne",
     "TIN.GaussianBenchmark",
     "TIN.PhysicalTwo",
@@ -221,10 +221,10 @@
   "modules": 239,
   "paper_files_verified": false,
   "python": "3.12.16",
-  "reference_inventory_sha256": "d7212b7b10e40b2d0b30d3099f2c2f00aacf3c9df842388ae57338a885d768f1",
-  "reference_mode": "V10 fingerprints only",
+  "reference_inventory_sha256": "57bc0ba9834b3fb0cb6cc2e4f5937a8c902a7d3af03ac0505389c8ada3992c75",
+  "reference_mode": "Manuscript fingerprints only",
   "regenerated_data_files": 3,
-  "source_lock_sha256": "2e7b23712ae6f455f9d8b98ac981323a3e504068e18f900d69cddfc5667b4886",
+  "source_lock_sha256": "eec7d21958b986413baa1f77f63a5535ec1547ad1571b0fe845261d93398e8f7",
   "status": "passed",
   "steps": [
     {
@@ -236,7 +236,7 @@
       ],
       "log": "version.log",
       "returncode": 0,
-      "seconds": 3.99
+      "seconds": 5.89
     },
     {
       "command": [
@@ -246,7 +246,7 @@
       ],
       "log": "build.log",
       "returncode": 0,
-      "seconds": 5.27
+      "seconds": 115.22
     },
     {
       "command": [
@@ -258,7 +258,7 @@
       ],
       "log": "audit.log",
       "returncode": 0,
-      "seconds": 22.7
+      "seconds": 17.87
     },
     {
       "command": [
@@ -270,7 +270,7 @@
       ],
       "log": "trace.log",
       "returncode": 0,
-      "seconds": 8.48
+      "seconds": 10.09
     },
     {
       "command": [
@@ -282,7 +282,7 @@
       ],
       "log": "targets.log",
       "returncode": 0,
-      "seconds": 3.29
+      "seconds": 12.41
     },
     {
       "command": [
@@ -290,11 +290,11 @@
         "env",
         "leanchecker",
         "--verbose",
-        "TIN.V10"
+        "TIN.Theorems"
       ],
-      "log": "leanchecker-TIN.V10.log",
+      "log": "leanchecker-TIN.Theorems.log",
       "returncode": 0,
-      "seconds": 9.8
+      "seconds": 17.47
     },
     {
       "command": [
@@ -306,7 +306,7 @@
       ],
       "log": "leanchecker-TIN.LemmaOne.log",
       "returncode": 0,
-      "seconds": 8.26
+      "seconds": 10.57
     },
     {
       "command": [
@@ -318,7 +318,7 @@
       ],
       "log": "leanchecker-TIN.GaussianBenchmark.log",
       "returncode": 0,
-      "seconds": 8.26
+      "seconds": 14.63
     },
     {
       "command": [
@@ -330,7 +330,7 @@
       ],
       "log": "leanchecker-TIN.PhysicalTwo.log",
       "returncode": 0,
-      "seconds": 8.85
+      "seconds": 23.1
     },
     {
       "command": [
@@ -342,7 +342,7 @@
       ],
       "log": "leanchecker-TIN.TransitionAxes.log",
       "returncode": 0,
-      "seconds": 9.12
+      "seconds": 21.53
     },
     {
       "command": [
@@ -354,7 +354,7 @@
       ],
       "log": "leanchecker-TIN.GeneralPath.log",
       "returncode": 0,
-      "seconds": 8.25
+      "seconds": 10.67
     },
     {
       "command": [
@@ -366,7 +366,7 @@
       ],
       "log": "leanchecker-TIN.MatrixBoxes.log",
       "returncode": 0,
-      "seconds": 8.56
+      "seconds": 9.81
     },
     {
       "command": [
@@ -378,7 +378,7 @@
       ],
       "log": "leanchecker-TIN.Rectangles.log",
       "returncode": 0,
-      "seconds": 7.97
+      "seconds": 10.58
     },
     {
       "command": [
@@ -390,7 +390,7 @@
       ],
       "log": "leanchecker-TIN.Wydaeghe.log",
       "returncode": 0,
-      "seconds": 8.78
+      "seconds": 10.08
     },
     {
       "command": [
@@ -402,7 +402,7 @@
       ],
       "log": "leanchecker-Six.HighTheorem.log",
       "returncode": 0,
-      "seconds": 9.08
+      "seconds": 8.44
     },
     {
       "command": [
@@ -412,7 +412,7 @@
       ],
       "log": "finite.log",
       "returncode": 0,
-      "seconds": 3.41
+      "seconds": 3.65
     },
     {
       "command": [
@@ -423,7 +423,7 @@
       ],
       "log": "paths.log",
       "returncode": 0,
-      "seconds": 0.04
+      "seconds": 0.05
     },
     {
       "command": [
@@ -434,7 +434,7 @@
       ],
       "log": "knots.log",
       "returncode": 0,
-      "seconds": 0.66
+      "seconds": 0.71
     },
     {
       "command": [
@@ -445,7 +445,7 @@
       ],
       "log": "pairs.log",
       "returncode": 0,
-      "seconds": 0.76
+      "seconds": 0.83
     },
     {
       "command": [
@@ -459,7 +459,7 @@
       ],
       "log": "kernel.log",
       "returncode": 0,
-      "seconds": 175.23
+      "seconds": 241.56
     },
     {
       "command": [
