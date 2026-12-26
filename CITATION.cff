@@ -11,10 +11,9 @@ authors:
     given-names: Shuo
   - family-names: Jafar
     given-names: Syed A.
-version: "V10"
 date-released: "2026-12-26"
 doi: "10.5281/zenodo.25643783"
-repository-code: "https://github.com/TSEason2022/tin-beyond-the-quarter-disk"
+repository-code: "https://github.com/TSEason2022/tin-gaussian-interference-channel"
 # This field covers the software. Documentation and diagrams have separate terms.
 license: MIT
 keywords:
@@ -32,6 +31,5 @@ references:
         given-names: Syed A.
     title: "Treating Interference as Noise Beyond the Quarter Disk in the Two-User Gaussian Interference Channel"
     year: 2026
-    version: "V10"
     doi: "10.5281/zenodo.25643817"
     notes: "Preprint deposited on Zenodo."

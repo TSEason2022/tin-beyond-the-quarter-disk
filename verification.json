@@ -215,6 +215,7 @@
     "TIN.Tails",
     "TIN.Tangent",
     "TIN.TestDensity",
+    "TIN.Theorems",
     "TIN.Threshold",
     "TIN.ThresholdDecoder",
     "TIN.ThresholdInterval",
@@ -235,7 +236,6 @@
     "TIN.UniformFirst",
     "TIN.UniformSecond",
     "TIN.Users",
-    "TIN.V10",
     "TIN.VarianceKL",
     "TIN.Variational",
     "TIN.WeakConstant",
@@ -249,40 +249,40 @@
   "schema_version": 1,
   "targets": [
     {
-      "module": "TIN.V10",
-      "name": "TIN.V10.theorem_one"
+      "module": "TIN.Theorems",
+      "name": "TIN.Theorems.theorem_one"
     },
     {
-      "module": "TIN.V10",
-      "name": "TIN.V10.axis"
+      "module": "TIN.Theorems",
+      "name": "TIN.Theorems.axis"
     },
     {
-      "module": "TIN.V10",
-      "name": "TIN.V10.theorem_two"
+      "module": "TIN.Theorems",
+      "name": "TIN.Theorems.theorem_two"
     },
     {
-      "module": "TIN.V10",
-      "name": "TIN.V10.theorem_three"
+      "module": "TIN.Theorems",
+      "name": "TIN.Theorems.theorem_three"
     },
     {
-      "module": "TIN.V10",
-      "name": "TIN.V10.theorem_four"
+      "module": "TIN.Theorems",
+      "name": "TIN.Theorems.theorem_four"
     },
     {
-      "module": "TIN.V10",
-      "name": "TIN.V10.theorem_four_lp"
+      "module": "TIN.Theorems",
+      "name": "TIN.Theorems.theorem_four_lp"
     },
     {
-      "module": "TIN.V10",
-      "name": "TIN.V10.coding"
+      "module": "TIN.Theorems",
+      "name": "TIN.Theorems.coding"
     },
     {
-      "module": "TIN.V10",
-      "name": "TIN.V10.symmetric_bounds"
+      "module": "TIN.Theorems",
+      "name": "TIN.Theorems.symmetric_bounds"
     },
     {
-      "module": "TIN.V10",
-      "name": "TIN.V10.asymptotically_sharp"
+      "module": "TIN.Theorems",
+      "name": "TIN.Theorems.asymptotically_sharp"
     },
     {
       "module": "TIN.LemmaOne",

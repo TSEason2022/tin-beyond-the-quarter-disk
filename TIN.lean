@@ -227,7 +227,7 @@ import TIN.Unbalanced
 import TIN.UniformFirst
 import TIN.UniformSecond
 import TIN.Users
-import TIN.V10
+import TIN.Theorems
 import TIN.VarianceKL
 import TIN.Variational
 import TIN.WeakConstant

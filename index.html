@@ -35,7 +35,7 @@ footer{padding-block:27px;border-top:1px solid var(--rule);font-size:13px;color:
 @media(max-width:820px){.hero{grid-template-columns:1fr;padding:32px 0}figure{max-width:520px;margin:auto}.pair,.columns{grid-template-columns:1fr}.hero>div:first-child{max-width:570px}.row{grid-template-columns:62px 1fr;gap:12px}.row a{grid-column:2;text-align:left}.row .eyebrow{font-size:11px;letter-spacing:0}main,header,footer{padding-inline:20px}nav{gap:12px}header{gap:12px}.metrics b{font-size:30px}.metrics span{font-size:12px}.box{padding:20px}.metrics{gap:12px}h1{font-size:clamp(42px,9vw,65px)}}
 @media(max-width:480px){.metrics{grid-template-columns:1fr}.metrics b{display:inline-block;min-width:100px}.item{padding:18px}nav{width:100%;justify-content:space-between}nav a{font-size:13px}.actions{gap:12px}.choices button{padding:6px;font-size:12px} .row{display:block}.row h3{margin:8px 0}.row a{display:inline-block;margin-top:9px}}
 </style></head>
-<body><header><div class="word"><i class="mark"></i> TIN / V10 <span class="tag">Lean 4.36</span></div>
+<body><header><div class="word"><i class="mark"></i> TIN <span class="tag">Lean 4.36</span></div>
 <nav aria-label="Research guide"><a href="#pair">Example</a><a href="#results">Results</a><a href="#audit">Verification</a><a href="evidence/Index.html">Theorem index ↗</a></nav></header>
 <main>
 <section class="hero"><div><div class="eyebrow">Information theory · Lean 4</div>
@@ -43,7 +43,7 @@ footer{padding-block:27px;border-top:1px solid var(--rule);font-size:13px;color:
 <p class="sub">When does treating interference as noise achieve sum capacity in the two-user Gaussian interference channel?</p>
 <p class="authors">Shuo Tan &nbsp;·&nbsp; Syed A. Jafar<small>University of California, Irvine</small></p>
 <p class="intro">Two reduced parameters describe a family of channels. They can guarantee optimality for every member, rule it out for every member, or leave both outcomes possible.</p>
-<div class="actions"><a class="primary" href="evidence/Index.html#TIN.V10.theorem_one">Read Theorem 1 →</a><a href="#pair">Compare two channels ↓</a></div></div>
+<div class="actions"><a class="primary" href="evidence/Index.html#TIN.Theorems.theorem_one">Read Theorem 1 →</a><a href="#pair">Compare two channels ↓</a></div></div>
 <div><figure><div class="map"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 464" role="img" aria-labelledby="title desc">
 <title id="title">The two projections of TIN optimality</title>
 <desc id="desc">The closed quarter disk of Tan and Jafar [6] is the universal region. The light area has both outcomes. The hatched area, including its dashed boundary and both axes above one, admits no TIN-optimal channel.</desc>
@@ -91,22 +91,22 @@ footer{padding-block:27px;border-top:1px solid var(--rule);font-size:13px;color:
 <div class="row"><span class="eyebrow">Thm. 1</span><div><h3>What can two reduced parameters decide?</h3>
 <p>Fix the signs and let <span style="white-space:nowrap;font:18px Georgia,serif"><i>u<sub>i</sub></i> = |<i>h<sub>ji</sub></i>|(1 + <i>h<sub>ij</sub></i><sup>2</sup><i>P<sub>j</sub></i>)</span>, <i>j</i> = 3 − <i>i</i>. The closed quarter disk of Tan and Jafar [6], including its arc, is exactly where TIN achieves sum capacity on every compatible channel. For positive coordinates, at least one channel admits TIN optimality exactly when min(u₁, u₂) &lt; 1 or max(u₁, u₂) &lt; √e. On either axis, both tests hold exactly up to and including the unit intercept.</p></div><a href="evidence/Index.html#TIN.ProjectionConsequences.classification">Both projections ↗</a></div>
 <div class="row"><span class="eyebrow">Thm. 2</span><div><h3>How close is the explicit symmetric test?</h3><p>The logarithmic test certifies power up to a threshold asymptotic to √e/g³ as g decreases to zero. The true TIN threshold has the same leading term. Adding a second noise level raises the certified power by (½ + o(1))/g².</p></div>
-<a href="evidence/Index.html#TIN.V10.theorem_two">Weak interference ↗</a></div>
+<a href="evidence/Index.html#TIN.Theorems.theorem_two">Weak interference ↗</a></div>
 <div class="row"><span class="eyebrow">Thm. 3</span><div><h3>When do the weighted comparisons work?</h3><p>When both cross gains are nonzero, a sharp relative entropy inequality gives an exact test for the existence of weights, even at unequal powers and gains. Passing the test is sufficient for TIN optimality. Failing it leaves room for a stronger converse.</p></div>
-<a href="evidence/Index.html#TIN.V10.theorem_three">Exact test ↗</a></div>
+<a href="evidence/Index.html#TIN.Theorems.theorem_three">Exact test ↗</a></div>
 <div class="row"><span class="eyebrow">Thm. 4</span><div><h3>Can mixing comparisons go further?</h3><p>Each receiver forms a convex mixture of valid comparisons, using the same weights for both input columns. TIN is optimal if both combined tails are nonnegative. Matrix paths certify two regions reaching beyond the optimized two-level test at (P, g) = (1, 0.5813) and (10, 0.3821). Both regions also include asymmetric channels.</p></div>
-<a href="evidence/Index.html#TIN.V10.theorem_four">Tail criterion ↗</a></div>
+<a href="evidence/Index.html#TIN.Theorems.theorem_four">Tail criterion ↗</a></div>
 <div class="actions"><a href="evidence/Index.html#TIN.LemmaOne.characterization">Sharp inequality ↗</a><a href="evidence/Index.html#TIN.Cost.power_advantage">Second-level gain ↗</a><a href="evidence/Index.html#TIN.Rectangles.rectangles">Strict separation ↗</a></div>
 </section>
 <section id="audit"><div class="eyebrow">03 &nbsp; / &nbsp; Verification</div><h2>From the statement to the kernel</h2>
 <div class="box"><div class="metrics"><div><b>2,421</b><span>Named TIN theorems and lemmas</span></div><div><b>331</b><span>Individually inspected targets</span></div><div><b>36,681</b><span>Logical declarations replayed</span></div></div>
-<p>Lean 4.36.0 checked the V10 formalization. Joint replay covered 1,408 modules across TIN, Six and Letters. The full dependency traversal found only <code>propext</code>, <code>Classical.choice</code> and <code>Quot.sound</code>.</p>
+<p>Lean 4.36.0 checked the formalization. Joint replay covered 1,408 modules across TIN, Six and Letters. The full dependency traversal found only <code>propext</code>, <code>Classical.choice</code> and <code>Quot.sound</code>.</p>
 <p style="margin-top:13px"><a href="evidence/Index.html">Browse statements</a> &nbsp; · &nbsp; <a href="evidence/summary.json">Read the audit</a> &nbsp; · &nbsp; <a href="evidence/targets.log">See all probes</a></p></div>
 <div class="columns" style="margin-top:26px"><div><h3>What was checked?</h3><p class="note">The four main theorems stand independently of Wydaeghe [10]. His pinned proof enters the <a href="evidence/Index.html#TIN.Wydaeghe.eventual">refined threshold identity</a>. The <a href="docs/Paper.md">paper guide</a> identifies alternative derivations and separates Lean proofs from computed figure values. The interactive plot is a reading aid.</p></div>
 <div><h3>Reproduce the checks</h3><pre>lake exe cache get
 sh ./check.sh</pre><p class="note">Run in the project directory. See the <a href="docs/Reproduce.md">reproduction guide</a> for requirements and expected output.</p></div></div>
 </section>
-</main><footer><span>Shuo Tan &amp; Syed A. Jafar · V10 research companion</span><div class="actions"><a href="https://doi.org/10.5281/zenodo.25643817">Paper DOI</a><a href="https://doi.org/10.5281/zenodo.25643783">Software DOI</a><a href="CITATION.cff">Citation</a><a href="COPYRIGHT.md">Rights</a><a href="THIRD_PARTY.md">Sources</a></div></footer>
+</main><footer><span>Shuo Tan &amp; Syed A. Jafar · research companion</span><div class="actions"><a href="https://doi.org/10.5281/zenodo.25643817">Paper DOI</a><a href="https://doi.org/10.5281/zenodo.25643783">Software DOI</a><a href="CITATION.cff">Citation</a><a href="COPYRIGHT.md">Rights</a><a href="THIRD_PARTY.md">Sources</a></div></footer>
 <script>
 const svg=document.querySelector('.map svg'),dot=svg.querySelector('#point');
 const e100=Math.sqrt(Math.E)*100, val=document.getElementById('verdict'), reason=document.getElementById('reason');

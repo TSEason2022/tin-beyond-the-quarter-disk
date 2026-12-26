@@ -1,6 +1,6 @@
 # Copyright and licensing
 
-**TIN Lean companion · V10**
+**TIN Lean companion**
 
 Shuo Tan and Syed A. Jafar · [Archived release](https://doi.org/10.5281/zenodo.25643783)
 
@@ -16,11 +16,11 @@ The companion’s original documentation and illustrations are licensed under [C
 
 When sharing this material, credit the creators, retain the applicable notices, link to the source and license where practicable, and indicate changes. For example, a redrawn diagram could carry the following credit.
 
-> Adapted from Shuo Tan and Syed A. Jafar, [TIN Lean companion, V10](https://doi.org/10.5281/zenodo.25643783), © 2026 The TIN Lean contributors, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Colors and labels changed.
+> Adapted from Shuo Tan and Syed A. Jafar, [TIN Lean companion](https://doi.org/10.5281/zenodo.25643783), © 2026 The TIN Lean contributors, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Colors and labels changed.
 
 ## Manuscript · All rights reserved
 
-The [V10 paper](https://doi.org/10.5281/zenodo.25643817), *Treating Interference as Noise Beyond the Quarter Disk in the Two-User Gaussian Interference Channel*, is a separate work. Its copyright remains with the respective rights holders. The licenses above exclude the manuscript, its source, text and figures. Public access to the PDF grants no additional reuse license. Applicable statutory exceptions and any separate permissions remain in effect.
+The [long paper](https://doi.org/10.5281/zenodo.25643817), *Treating Interference as Noise Beyond the Quarter Disk in the Two-User Gaussian Interference Channel*, is a separate work. Its copyright remains with the respective rights holders. The licenses above exclude the manuscript, its source, text and figures. Public access to the PDF grants no additional reuse license. Applicable statutory exceptions and any separate permissions remain in effect.
 
 ## Third-party material and provenance
 
@@ -30,4 +30,4 @@ The [paper guide](docs/Paper.md) identifies the paper versions. The [source lock
 
 ## Research tools
 
-The V10 acknowledgment records assistance from GPT-6.2 and GPT-6.3 Astra with literature review, proof development, figure plotting and manuscript editing, especially in the appendices. The authors take responsibility for the formulation, proof strategy and correctness of the mathematical results. AI tools also assisted with Lean implementation, checking and preparation of this companion. Lean checks the formal statements under the [recorded assumptions](docs/Coverage.md). Readers should assess the correspondence with the manuscript separately.
+The acknowledgment records assistance from GPT-6.2 and GPT-6.3 Astra with literature review, proof development, figure plotting and manuscript editing, especially in the appendices. The authors take responsibility for the formulation, proof strategy and correctness of the mathematical results. AI tools also assisted with Lean implementation, checking and preparation of this companion. Lean checks the formal statements under the [recorded assumptions](docs/Coverage.md). Readers should assess the correspondence with the manuscript separately.

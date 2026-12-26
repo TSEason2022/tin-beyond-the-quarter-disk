@@ -1,9 +1,9 @@
 # Treating Interference as Noise Beyond the Quarter Disk in the Two-User Gaussian Interference Channel
 
 **Shuo Tan and Syed A. Jafar** · University of California, Irvine  
-Lean 4.36.0 · V10 · [Read the paper (PDF)](https://zenodo.org/records/25643817/files/TIN-Beyond-the-Quarter-Disk-v10-main-results.pdf?download=1) · [Download the proofs (ZIP)](https://zenodo.org/records/25643783/files/TIN-Lean-V10.zip?download=1)
+Lean 4.36.0 · [Read the paper](https://doi.org/10.5281/zenodo.25643817) · [Download the proofs (ZIP)](https://github.com/TSEason2022/tin-gaussian-interference-channel/releases/download/v1.0/TIN-Lean.zip)
 
-[Main results](docs/Results.md) · [Lean statements](TIN/V10.lean) · [Paper to proof](docs/Paper.md) · [Reproduce the checks](docs/Reproduce.md)
+[Main results](docs/Results.md) · [Lean statements](TIN/Theorems.lean) · [Paper to proof](docs/Paper.md) · [Reproduce the checks](docs/Reproduce.md)
 
 ## One point, two answers
 
@@ -24,7 +24,7 @@ For positive powers, unit direct gains and unit noise variances, fix the cross-g
 
 <p align="center"><img width="410" src="regions.svg" alt="Every channel in the closed quarter disk, both outcomes in the light region, no channel in the hatched region or beyond either unit intercept on the axes. The point (1,1) lies in the light region."></p>
 
-* **Every** · The dark quarter disk $u_1^2+u_2^2\le 1$ includes its arc. [Tan and Jafar, V10 reference 6](https://arxiv.org/abs/2612.33640v1) established this universal region.
+* **Every** · The dark quarter disk $u_1^2+u_2^2\le 1$ includes its arc. [Tan and Jafar, reference 6](https://arxiv.org/abs/2612.33640v1) established this universal region.
 * **Some** · In the light region, one can find both a TIN-optimal channel and a channel where time division improves the sum rate. The point $(1,1)$ gives the two examples above.
 * **None** · The hatched region includes its dashed boundary. On either axis the answer changes directly from every to none just beyond the unit intercept.
 
@@ -34,21 +34,21 @@ $$
 \min(u_1,u_2)<1 \quad\text{or}\quad \max(u_1,u_2)<\sqrt e.
 $$
 
-The same pair of weighted entropy comparisons recovers both regions when the weights can depend on the channel. See the [axis and interior statements](TIN/V10.lean#L24-L41).
+The same pair of weighted entropy comparisons recovers both regions when the weights can depend on the channel. See the [axis and interior statements](TIN/Theorems.lean#L24-L41).
 
 ## What if the powers and gains are specified?
 
 | Result | What it establishes |
 |---|---|
-| [Theorem 2](TIN/V10.lean#L43-L51) · Symmetric channels | A single logarithmic inequality certifies TIN optimality. As $g$ decreases to zero, its power threshold and the true TIN threshold both grow as $\sqrt e/g^3$. |
-| [Theorem 3](TIN/V10.lean#L53-L63) · Unequal powers and gains | A [sharp entropy inequality](TIN/LemmaOne.lean) gives a necessary and sufficient test for the existence of comparison weights when both cross gains are nonzero. Passing the test proves TIN optimality. If the test fails, a different converse may still prove optimality. |
-| [Theorem 4](TIN/V10.lean#L65-L85) · Mixing comparisons | Nonnegative combined tails certify TIN optimality. [Exact path mixtures](docs/Certificates.md) reach beyond the optimized two-level test at $(P,g)=(1,0.5813)$ and $(10,0.3821)$ and extend to asymmetric channels. |
+| [Theorem 2](TIN/Theorems.lean#L43-L51) · Symmetric channels | A single logarithmic inequality certifies TIN optimality. As $g$ decreases to zero, its power threshold and the true TIN threshold both grow as $\sqrt e/g^3$. |
+| [Theorem 3](TIN/Theorems.lean#L53-L63) · Unequal powers and gains | A [sharp entropy inequality](TIN/LemmaOne.lean) gives a necessary and sufficient test for the existence of comparison weights when both cross gains are nonzero. Passing the test proves TIN optimality. If the test fails, a different converse may still prove optimality. |
+| [Theorem 4](TIN/Theorems.lean#L65-L85) · Mixing comparisons | Nonnegative combined tails certify TIN optimality. [Exact path mixtures](docs/Certificates.md) reach beyond the optimized two-level test at $(P,g)=(1,0.5813)$ and $(10,0.3821)$ and extend to asymmetric channels. |
 
 The four main results have proofs independent of Wydaeghe [10]. The [refined weak-interference identity](TIN/Wydaeghe.lean) uses his pinned result. The [dependency guide](docs/Coverage.md) explains the distinction.
 
 ## Read or reproduce the verification
 
-[Download the V10 archive](https://zenodo.org/records/25643783/files/TIN-Lean-V10.zip?download=1) and extract it. Open `index.html` locally to explore the diagram, or `evidence/Index.html` to search theorem statements, source locations and axioms. Both pages work offline.
+[Download the proof archive](https://github.com/TSEason2022/tin-gaussian-interference-channel/releases/download/v1.0/TIN-Lean.zip) and extract it. Open `index.html` locally to explore the diagram, or `evidence/Index.html` to search theorem statements, source locations and axioms. Both pages work offline.
 
 With Git, Elan and Python 3.12 available, run these commands from the project directory.
 
@@ -56,6 +56,8 @@ With Git, Elan and Python 3.12 available, run these commands from the project di
 lake exe cache get
 sh ./check.sh
 ```
+
+This project edition names the main module `TIN.Theorems`. The [Zenodo deposit](https://doi.org/10.5281/zenodo.25643783) preserves the original package.
 
 The [recorded run](evidence/summary.json) passed all 21 steps. It indexed 2,421 named results in 239 TIN modules and inspected 331 selected statements. [Joint kernel replay](evidence/kernel.log) matched all 36,681 logical declarations across 1,408 TIN, Six and Letters modules. The transitive axiom set was `propext`, `Classical.choice` and `Quot.sound`. The Lean toolchain, mathlib and its dependencies remain trusted.
 
